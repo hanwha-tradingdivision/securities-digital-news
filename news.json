@@ -1,7 +1,15 @@
 {
   "query": "증권 디지털 OR STO OR 토큰증권 OR 토큰화 OR 디지털자산 OR 디지털채권",
-  "generated_kst": "2026-12-04 20:29 KST",
+  "generated_kst": "2026-12-05 13:13 KST",
   "items": [
+    {
+      "title": "디지털융합산업협회, 가상자산 과세·원화 스테이블코인 전략 논의",
+      "source": "한국금융신문",
+      "published_kst": "2026-12-04 18:18 KST",
+      "published_ts": 1796375931,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcmRwak5qNEs5VzQ3MHMxa0pjYV9wOEwyTVBHSlBQZ3FCTWlaMHdUZUZHeEJUcGFINEhRNWIySzJjQ1hMZHVIVTRES2JENDBFVU5PMllUMXVuZUZla2dqN2d0aE12eGRnbDAzN3VHN2Nfak9CR0FSX0VjMFE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcmRwak5qNEs5VzQ3MHMxa0pjYV9wOEwyTVBHSlBQZ3FCTWlaMHdUZUZHeEJUcGFINEhRNWIySzJjQ1hMZHVIVTRES2JENDBFVU5PMllUMXVuZUZla2dqN2d0aE12eGRnbDAzN3VHN2Nfak9CR0FSX0VjMFE?oc=5\" target=\"_blank\">"
+    },
     {
       "title": "코인 급락에도 판 키우는 '토큰화'…금융 본류로",
       "source": "주간한국",
@@ -17,6 +25,22 @@
       "published_ts": 1796371200,
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SzZLdVRoSHlzLVdTWWJMMVk5YzN6Q0xuQjlHeF92blk4d2FHVkdMSUJpSzBCZ2ZoNEUzb1c3aDB2M21NM0IyVUlBSHhEaFlFQ1pyRE5Vb0x6czkwSm5jQkdBdndMdTlUSldyX2p3?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE91SzZLdVRoSHlzLVdTWWJMMVk5YzN6Q0xuQjlHeF92blk4d2FHVkdMSUJpSzBCZ2ZoNEUzb1c3aDB2M21NM0IyVUlBSHhEaFlFQ1pyRE5Vb0x6czkwSm5jQkdBdndMdTlUSldyX2p3?oc=5\" target=\"_blank\">KB증권, 벤처투자·토큰증권 투트랙"
+    },
+    {
+      "title": "삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만3895명으로 늘어",
+      "source": "디지털데일리",
+      "published_kst": "2026-12-04 16:31 KST",
+      "published_ts": 1796369462,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GUlFBbDA4bDF1UFlmZmFWX0V5QndQcjk2S1hmS0VmZEJOX3cwRkdQWG9EYnRmS293TXJ2ZmhySmNuX3FUbWQ2WlR3TVdyVUNhNUY4N1VHMUlIa0l3ZW4zeGpB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GUlFBbDA4bDF1UFlmZmFWX0V5QndQcjk2S1hmS0VmZEJOX3cwRkdQWG9EYnRmS293TXJ2ZmhySmNuX3FUbWQ2WlR3TVdyVUNhNUY4N1VHMUlIa0l3ZW4zeGpB?oc=5\" target=\"_blank\">삼성증권, 개인정보 유출 고객에 3만원씩 지급…피해자 1만389"
+    },
+    {
+      "title": "주식 거래대금 40% 줄자…증권사 3분기 순익 60% 급감",
+      "source": "디지털데일리",
+      "published_kst": "2026-12-04 16:28 KST",
+      "published_ts": 1796369328,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IcWdjNFdfcThVZG81SWJPUFlERXF6U2ZJaXdHQzhoYU9CbnNFZnc5VkNpVXh0WC1MZXBLNU1NRWFCWExLa1NfaE5FQXMxZUhBa2hZSGhXajVtbG4yY0VWbXpR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IcWdjNFdfcThVZG81SWJPUFlERXF6U2ZJaXdHQzhoYU9CbnNFZnc5VkNpVXh0WC1MZXBLNU1NRWFCWExLa1NfaE5FQXMxZUhBa2hZSGhXajVtbG4yY0VWbXpR?oc=5\" target=\"_blank\">주식 거래대금 40% 줄자…증권사 3분기 순익 60% 급감</a"
     },
     {
       "title": "고객 뺏고 뺏기던 증권사들… 토큰증권 앞두고 ‘적과의 동침’",
@@ -83,28 +107,36 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEMTU2Rk1rWFQtSDBwTlJxRHAzRm53U3BrWmpMWG9PRXFPVjJ5cVVpSVZ0azBndFJTM3JMS1EyM1JrUTVNSGpiMHRXWVNjU0JN?oc=5\" target=\"_blank\">미 SEC 위원장 \"수개월 내 토큰화 증권 관련 규칙 제정 검토\"</a>&nbsp;&nbsp;<font c"
     },
     {
-      "title": "NH투자증권·키움증권·코스콤, 사모 MMF 토큰화 추진",
-      "source": "코리아리포트",
-      "published_kst": "2026-12-03 20:46 KST",
-      "published_ts": 1796298383,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mYWN0UnpETE5WNXhRazlwN1oyZkN6VTQtRG84V090dWY3QnJPaHBOLU1lVlgyOXhoWUVKNUU2VDJDTXhsVVNWTFhqR29XVG5qSjFwT3JIN0FMTml3RzIxTHBpR2o1MXVLeWtvRnhEYlU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1mYWN0UnpETE5WNXhRazlwN1oyZkN6VTQtRG84V090dWY3QnJPaHBOLU1lVlgyOXhoWUVKNUU2VDJDTXhsVVNWTFhqR29XVG5qSjFwT3JIN0FMTml3RzIxTHBpR2o1MXVLeWtvRnhEYlU?oc=5\" target=\"_blank\">NH투자증권·키움증권·코스콤,"
+      "title": "AMC, SEC에 주식 토큰화 시 발행사 승인 의무화 요구",
+      "source": "IDNFinancials",
+      "published_kst": "2026-12-03 22:40 KST",
+      "published_ts": 1796305200,
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNbmc3OG5BQnUxMjhneXhjbVo1OGJ3bHlYZjgxOE94by1hVHhpMWJMTVVRbDVYbnVZS1RQQmRnTnJ0Q0UwZ3A3d2U3MmNFNllHdlVOQzBNN091N1RmSXRMUTF3UnF3RWJ2RWw0WG5jSlczM1dHQS1semE2WVFwcTNOd0tMRk1Hd0VDWm5HclhWS3JqREN3OF9Nb05NcUtlRWZsNGJLVTBmaVgwU1d6NUVTN1FucE92SC1kOWM2ZVFYYTVHVlJDNjRFX2dUOTdrWFN4VWFwVGR3NWZldVo5VnN1ejZRTkJIT3dNa0kweDZ1TndNY3pIX3B4N3BGdndHT0t2LU5jdVFMUXBxVWRpYTE3N1lYZS1PQy03emcwdG5rNURfWWtzdGhmR25nNUdFbHk4Y09fNXZLR1JqM0VBdmNfUUFB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgJBVV95cUxNbmc3OG5BQnUxMjhneXhjbVo1OGJ3bHlYZjgxOE94by1hVHhpMWJMTVVRbDVYbnVZS1RQQmRnTnJ0Q0UwZ3A3d2U3MmNFNllHdlVOQzBNN091N1RmSXRMUTF3UnF3RWJ2RWw0WG5jSlczM1dHQS1semE2WVFwcTNOd0tMRk1Hd0VDWm5Hcl"
     },
     {
-      "title": "NH투자證은 펀드·키움證은 채권…정형증권 토큰화 '동맹'",
-      "source": "이코노미트리뷴",
-      "published_kst": "2026-12-03 17:32 KST",
-      "published_ts": 1796286742,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTVE3V09uN1BOSlhhODRwdU5ucXBORFhBSWo0SXZsbGpuVjVuT3ZrWDk0RXFLcnVOSUpia1EtX3JaYkhwZWNweUdqcW5IdnFxRnE3N2E1TjhURWVPMGRTVFlxbEtnbXNGcEZVNTRSQXA3dnlkTzFv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTVE3V09uN1BOSlhhODRwdU5ucXBORFhBSWo0SXZsbGpuVjVuT3ZrWDk0RXFLcnVOSUpia1EtX3JaYkhwZWNweUdqcW5IdnFxRnE3N2E1TjhURWVPMGRTVFlxbEtnbXNGcEZVNTRSQXA3dnlkTzFv?oc=5\" target=\"_blank\">NH투자證은 "
+      "title": "하나금융, 하나증권 각자대표 후보에 박재현·정영균 추천",
+      "source": "디지털투데이",
+      "published_kst": "2026-12-03 21:03 KST",
+      "published_ts": 1796299387,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOGNFeDY0N2tKcWVwb2hXV19GV0xSOGNUVjVBLVZxTWVkcWNrMXVURk1oa2MtTDFmcHFsUUc4SEFheXJiRWJWaUJSMGxiSkY2dlhjZ29NVVUxbjNhTFBkUWdYb1pDTC1PamJqWEtaUU1VZjg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOGNFeDY0N2tKcWVwb2hXV19GV0xSOGNUVjVBLVZxTWVkcWNrMXVURk1oa2MtTDFmcHFsUUc4SEFheXJiRWJWaUJSMGxiSkY2dlhjZ29NVVUxbjNhTFBkUWdYb1pDTC1PamJqWEtaUU1VZjg?oc=5\" target=\"_blank\">하나금융, 하나증권 각"
     },
     {
-      "title": "조각투자 넘어 MMF까지…키움·NH證 손잡고 토큰증권 진출",
-      "source": "뉴스1",
-      "published_kst": "2026-12-03 17:12 KST",
-      "published_ts": 1796285577,
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRlFuaUV6WU82UTh4YUY4bllFUHY5U3gzNkF4LVJ4RnpyUVJPSE12YkRlRlhRSlVCdHJzRDNfSzYtSEZzTzdjQk5HUHcyT1M2M05Pb2dzN1hlTXNjM2lR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRlFuaUV6WU82UTh4YUY4bllFUHY5U3gzNkF4LVJ4RnpyUVJPSE12YkRlRlhRSlVCdHJzRDNfSzYtSEZzTzdjQk5HUHcyT1M2M05Pb2dzN1hlTXNjM2lR?oc=5\" target=\"_blank\">조각투자 넘어 MMF까지…키움·NH證 손잡고 토큰증권 진출</a>&nb"
+      "title": "NH투자증권, 키움증권·코스콤과 '정형증권 토큰화' 공동 추진 MOU 체결",
+      "source": "마일드경제",
+      "published_kst": "2026-12-03 18:00 KST",
+      "published_ts": 1796288400,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ta05ZVmRRTHkzTHRGTDdrSWZDbWt6TllrcEJtQW5QVUJEeVpsZXR3VnhMd19mTmI2Y3hzMzlxMHpRMHoyN1I5bk5FaXBmV1ZydENlOWZjbFpjMVpkdFh4Y01RSTFTQzRSMmVj?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ta05ZVmRRTHkzTHRGTDdrSWZDbWt6TllrcEJtQW5QVUJEeVpsZXR3VnhMd19mTmI2Y3hzMzlxMHpRMHoyN1I5bk5FaXBmV1ZydENlOWZjbFpjMVpkdFh4Y01RSTFTQzRSMmVj?oc=5\" target=\"_blank\">NH투자증권, 키움증권·코스콤과 '정형증권"
+    },
+    {
+      "title": "차기 신한은행장 김정남... 정상혁, 증권 대표로",
+      "source": "디지털포스트",
+      "published_kst": "2026-12-03 17:22 KST",
+      "published_ts": 1796286167,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bWVFNTVRcDhOeUk2VVBxNk5NdFdJQUxBWXdtRGJSTzY3NDk3bW4yaUwwd3FVZVc0T3IwMmxsS3F5SDk0XzY0eHZ0Qk1pSmZlZk00NVBZeGFzRlR4d1FIUWtsSEd4VW8yRWY4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE14bWVFNTVRcDhOeUk2VVBxNk5NdFdJQUxBWXdtRGJSTzY3NDk3bW4yaUwwd3FVZVc0T3IwMmxsS3F5SDk0XzY0eHZ0Qk1pSmZlZk00NVBZeGFzRlR4d1FIUWtsSEd4VW8yRWY4?oc=5\" target=\"_blank\">차기 신한은행장 김정남... 정상혁, 증권"
     },
     {
       "title": "키움증권·NH투자증권·코스콤, 토큰증권 활성화 업무협약 체결… 첫 과제는 MMF 토큰화",
@@ -115,30 +147,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE85N1dOVmpySXQ0bkRXQ2tpS0lFZ1JoZk5QSVlPZU1MVHNIZDVPVUpiRkl1MEJvV3gwMmtaU3A5V3lrdmV3ZDFXeUVRQWljdVVWdW14bmNYd3JGVDZVX1pyNEx1SV90QWVLRnhR?oc=5\" target=\"_blank\">키움증권·NH투자증권·코스콤, 토큰증권 활"
     },
     {
-      "title": "키움증권·NH투자증권·코스콤, 토큰증권 사업 맞손…MMF 토큰화 추진",
-      "source": "인포스탁데일리",
-      "published_kst": "2026-12-03 16:41 KST",
-      "published_ts": 1796283698,
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwaXNNci1ZdUhZdFk2YmxmbWZ0cVVzS2hGTDIzRUJDa0RyTWRmRnRad3Z2cGFHbzcyYUVOblhpR2xBNzNPZmVMWHA1UEFWQTVpUmhrY281SUVoc0JlY2NyZHpmdUg0eTVVYXFCZXFIc0tyVU84dVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAwaXNNci1ZdUhZdFk2YmxmbWZ0cVVzS2hGTDIzRUJDa0RyTWRmRnRad3Z2cGFHbzcyYUVOblhpR2xBNzNPZmVMWHA1UEFWQTVpUmhrY281SUVoc0JlY2NyZHpmdUg0eTVVYXFCZXFIc0tyVU84dVE?oc=5\" target=\"_blank\">키움증권·NH투"
-    },
-    {
-      "title": "NH투자증권, 키움증권·코스콤과 토큰증권 발행 공동 추진",
-      "source": "FETV",
-      "published_kst": "2026-12-03 16:38 KST",
-      "published_ts": 1796283489,
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96bFN1LThaRTkxTXJ6M2hXeHA5alpkdnhHRGpiQVpxTXNqSGhUNjRoX3dDRjF0ZzR0YV9LNGpOS3BLdzA2ZGVlNzZVV2tsOHBOZVhfYTJfR0tURGdCRWNwQTRMVWlFTXJs?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE96bFN1LThaRTkxTXJ6M2hXeHA5alpkdnhHRGpiQVpxTXNqSGhUNjRoX3dDRjF0ZzR0YV9LNGpOS3BLdzA2ZGVlNzZVV2tsOHBOZVhfYTJfR0tURGdCRWNwQTRMVWlFTXJs?oc=5\" target=\"_blank\">NH투자증권, 키움증권·코스콤과 토큰증권 발행 공"
-    },
-    {
-      "title": "코스콤, NH투자·키움증권과 맞손…MMF·사모채권 토큰화 추진",
-      "source": "Chosunbiz",
-      "published_kst": "2026-12-03 16:18 KST",
-      "published_ts": 1796282280,
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDgyeXZmdkN4SGg3V184Q0t6cUhaVDFaVU9rb0MzOEl2WWVPZng1TmNCbm5TQ0lEU3BrU1pFQ2ZILThIV29ZNmVYdGJlNHF4cktqNlFoazhMcXBNeFNyclNJbVRBWks5SkEzeTMxVkpacXJhaFNuZ1FvOVVaQ1RvcklPYzBkQlVM0gGcAUFVX3lxTE1aTUpCaGdaU2R6QmpTYkpEVlFtVFNZOGgwbkM5LW5IY256YTV1Qndyc3RVSnBBUzR6TUVUZC1RX3lvWVA3MWswcHI0X0Rqb184anJKRXg3bVg4UXJqMVdDRmhFMlVXZGxSZ2hhUUtQQ1RZeXFZMGNPLVRLYTdnNmlDaWdyQ194SGF0WmduVW5qdW4wOTRuYlBBTXN1Yw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDgyeXZmdkN4SGg3V184Q0t6cUhaVDFaVU9rb0MzOEl2WWVPZng1TmNCbm5TQ0lEU3BrU1pFQ2ZILThIV29ZNmVYdGJlNHF4cktqNlFoazhMcXBNeFNyclNJbVRBWks5SkEzeTMxVkpacXJhaFNuZ1FvOVVaQ1RvcklPYzBkQlVM0gGcAU"
-    },
-    {
       "title": "부동산·음원 조각투자 시대 온다더니…토큰증권 '반쪽 출범' 위기",
       "source": "전자신문",
       "published_kst": "2026-12-03 15:00 KST",
@@ -147,92 +155,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5cUFucGRkcFlSTlBlMTBJQkdpUU5kRzdKRndjMTNSNkNzbVFORXJRckdSTVN1bGhoWG8tSy1SbUtINTdUbXJIRWwweHhmdw?oc=5\" target=\"_blank\">부동산·음원 조각투자 시대 온다더니…토큰증권 '반쪽 출범' 위기</a>&nbsp;&nbsp;<font colo"
     },
     {
-      "title": "“MMF·채권도 토큰으로 거래하는 시대”…코스콤·NH·키움 손잡았다",
-      "source": "매일경제 마켓",
-      "published_kst": "2026-12-03 14:30 KST",
-      "published_ts": 1796275849,
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kZlJ1TjhRYUw5UWEyS2FCTGlnbTRERklqZ1ljUDE5bFhQbFR1UHdiSURwb0tnbWp6MDhZMVlWSmNRcFhSa3BUdWJHbTlnTERiOFE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kZlJ1TjhRYUw5UWEyS2FCTGlnbTRERklqZ1ljUDE5bFhQbFR1UHdiSURwb0tnbWp6MDhZMVlWSmNRcFhSa3BUdWJHbTlnTERiOFE?oc=5\" target=\"_blank\">“MMF·채권도 토큰으로 거래하는 시대”…코스콤·NH·키움 손잡았다</a>&nbsp;&nbsp;<fo"
+      "title": "NH·키움증권, 코스콤과 MMF 토큰증권 첫 발행 나선다",
+      "source": "주간한국",
+      "published_kst": "2026-12-03 13:06 KST",
+      "published_ts": 1796270819,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12ckp1eGhOZkdqQThaNzB2OEdrUnE1WnhXWTZHcHdXNG1DUWhBcG9zNktFYUljUHU1aERyWHRDZ1M2V2dpbnVDdk04Wlljb2NLTVI4YXZEdE9jSlZHZnFnbEd2Mm1KUTJhY3Z0U3JTa0HSAXRBVV95cUxNdjU4U2h0cWd0MTNtZVRyWDV5TGtfT1VMalFfVkNmOGlrMC04R2d3Zm11bFFtazRFLXhUNndGT2t4OXpndXVEc1dLdl92LW94dHY5LUVxMFpKQTM3VDdLYWRJbjJneDlTQTJXdDd5c0tsdjF2SQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE12ckp1eGhOZkdqQThaNzB2OEdrUnE1WnhXWTZHcHdXNG1DUWhBcG9zNktFYUljUHU1aERyWHRDZ1M2V2dpbnVDdk04Wlljb2NLTVI4YXZEdE9jSlZHZnFnbEd2Mm1KUTJhY3Z0U3JTa0HSAXRBVV95cUxNdjU4U2h0cWd0MTNtZVRyWDV5TG"
     },
     {
-      "title": "NH투자증권, 키움증권·코스콤과 맞손…'정형증권 토큰화' 함께 추진",
-      "source": "파이낸셜포스트",
-      "published_kst": "2026-12-03 14:29 KST",
-      "published_ts": 1796275741,
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Va0t6blhqZ3N1TDJyN001Y3F2Z2hVa2NqTEpTRW5EOUZLVndEUGVsN19RbzMzbWx0T21SS3pxLTBreldFVDV6WVI2Z0lhT1VqQTVQWXRLbjNtTU5sWnE3SDhZRWF0VHE0c0xGWlNiT216MDZN?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1Va0t6blhqZ3N1TDJyN001Y3F2Z2hVa2NqTEpTRW5EOUZLVndEUGVsN19RbzMzbWx0T21SS3pxLTBreldFVDV6WVI2Z0lhT1VqQTVQWXRLbjNtTU5sWnE3SDhZRWF0VHE0c0xGWlNiT216MDZN?oc=5\" target=\"_blank\">NH투자증권, 키움증"
-    },
-    {
-      "title": "NH투자증권·키움증권·코스콤, 정형증권 토큰화 공동 추진",
-      "source": "파이낸셜투데이",
-      "published_kst": "2026-12-03 14:25 KST",
-      "published_ts": 1796275558,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43RmhockEtN2Q4Z2pmMk5IeU1lSXF1SEhTMzczMkZNcmk5MjJXSXFjLW95ZjRjZE1vNGxTSlNkYThhN2NydE5oVDRwM21FTldRNjFkaE5DeHZ4UHpHeHdnR1BWM1hXR2xFOHfSAW5BVV95cUxNSkpZMUtTT1N0b0twckwtOS1ISGlQTm8wSHloSVdDWVVHYi11QU1pTFFLNEZtZDByeldxOEdJQWxoR1ZlVXFqM2w1RmNza1ZPTExzWmI3RlpUZkZhMmZ4OE5Nc09uNktfWDdjQlIyQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE43RmhockEtN2Q4Z2pmMk5IeU1lSXF1SEhTMzczMkZNcmk5MjJXSXFjLW95ZjRjZE1vNGxTSlNkYThhN2NydE5oVDRwM21FTldRNjFkaE5DeHZ4UHpHeHdnR1BWM1hXR2xFOHfSAW5BVV95cUxNSkpZMUtTT1N0b0twckwtOS1ISGlQTm8wSH"
-    },
-    {
-      "title": "코스콤·NH투자증권·키움증권, 토큰증권 상품 발행 추진",
-      "source": "한국경제",
-      "published_kst": "2026-12-03 14:24 KST",
-      "published_ts": 1796275443,
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwZXRlYTdLVl9FNTlkRjZqbWg0NmtqZkRqLWc5Q2c2WFhycUJVTnpwMDVRRlpwZWs4dmtucEstZWxKdDViSkt2TEZTNTNPR0tjRDdNQ0UwTHVydw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwZXRlYTdLVl9FNTlkRjZqbWg0NmtqZkRqLWc5Q2c2WFhycUJVTnpwMDVRRlpwZWs4dmtucEstZWxKdDViSkt2TEZTNTNPR0tjRDdNQ0UwTHVydw?oc=5\" target=\"_blank\">코스콤·NH투자증권·키움증권, 토큰증권 상품 발행 추진</a>&nbsp;&nbsp"
-    },
-    {
-      "title": "코스콤, NH·키움증권과 정형증권 토큰화 업무협약 체결",
-      "source": "서울파이낸스",
-      "published_kst": "2026-12-03 13:47 KST",
-      "published_ts": 1796273278,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQm4tSWYtYlBQeXpLb1hXcmloeGtBWEJNOTMydXlSVU85bWFrNzc3aEFqSmxnaFBvczNMZHVXWm13bFNueUNJVFZSUVo3Z1p0N0ozVldGYVhVZDJENVE0VzZrOUdqT1ZLNGc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQm4tSWYtYlBQeXpLb1hXcmloeGtBWEJNOTMydXlSVU85bWFrNzc3aEFqSmxnaFBvczNMZHVXWm13bFNueUNJVFZSUVo3Z1p0N0ozVldGYVhVZDJENVE0VzZrOUdqT1ZLNGc?oc=5\" target=\"_blank\">코스콤, NH·키움증권과 정형증권 토큰화 업"
-    },
-    {
-      "title": "NH·키움증권, 토큰증권 시장 공동 진출…사모 MMF 발행 추진",
-      "source": "조세일보",
-      "published_kst": "2026-12-03 12:59 KST",
-      "published_ts": 1796270385,
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfYU9iY2ZXeHJmUmt2ZmRpMjUyc1dLaEdoN09VMTA0bnJnbEp6SWJBZnFnNWNnZ0dKd0szSE84bWVic1gwdjN0VDB5ME5uTk1ZSl9lRVZ5UzJzWl9xdmJiQ28xTHE3NVBJQVQ0UW92VW84N0Vj?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBfYU9iY2ZXeHJmUmt2ZmRpMjUyc1dLaEdoN09VMTA0bnJnbEp6SWJBZnFnNWNnZ0dKd0szSE84bWVic1gwdjN0VDB5ME5uTk1ZSl9lRVZ5UzJzWl9xdmJiQ28xTHE3NVBJQVQ0UW92VW84N0Vj?oc=5\" target=\"_blank\">NH·키움증권, 토큰"
-    },
-    {
-      "title": "키움증권·NH투자증권·코스콤, 토큰증권 사업 맞손",
-      "source": "비즈워치",
-      "published_kst": "2026-12-03 12:58 KST",
-      "published_ts": 1796270283,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92d1IyYWMtX3ZxRzlFdjdJZ1huTkVKUDZwTjd5YVZFbDdXdFNMcEZEczdFMllpTHFLTTJIWml2UVN1LWF1ZkNHQV9PSjlSWkt2eGFmRnJFQ294RWhhdXFhbWk3Wkl4TDhaVkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE92d1IyYWMtX3ZxRzlFdjdJZ1huTkVKUDZwTjd5YVZFbDdXdFNMcEZEczdFMllpTHFLTTJIWml2UVN1LWF1ZkNHQV9PSjlSWkt2eGFmRnJFQ294RWhhdXFhbWk3Wkl4TDhaVkE?oc=5\" target=\"_blank\">키움증권·NH투자증권·코스콤, 토큰증권 사업"
-    },
-    {
-      "title": "NH투자증권, 키움증권·코스콤과 정형증권 토큰화 추진",
-      "source": "라이센스뉴스",
-      "published_kst": "2026-12-03 12:34 KST",
-      "published_ts": 1796268873,
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mS1NYcXhRWS12b0ozQlN5MlhaOFlrakVkZlpnX2FHYnJMd0VNeXVNZHhnUHdacUpkRXdEOFlub3UwaklMZXBVZVRDYzZjN3VBNXh6M3V1dEliSU1RLURHNmRJd2hld1VUVzNn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9mS1NYcXhRWS12b0ozQlN5MlhaOFlrakVkZlpnX2FHYnJMd0VNeXVNZHhnUHdacUpkRXdEOFlub3UwaklMZXBVZVRDYzZjN3VBNXh6M3V1dEliSU1RLURHNmRJd2hld1VUVzNn?oc=5\" target=\"_blank\">NH투자증권, 키움증권·코스콤과 정형증권 "
-    },
-    {
-      "title": "NH투자·키움·코스콤, 정형증권 토큰화 3자 동맹 출범",
-      "source": "경제타임스",
-      "published_kst": "2026-12-03 12:05 KST",
-      "published_ts": 1796267148,
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oY0xzbEhkOTlLVFFrT29temZiMXRvc3JOMzBmTHpVdFB2b3hiSkxZdF8xOFpJT0hIRnpQcTdQOTVrTU85ZXNXVUhxVWd2TG4ySlJR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oY0xzbEhkOTlLVFFrT29temZiMXRvc3JOMzBmTHpVdFB2b3hiSkxZdF8xOFpJT0hIRnpQcTdQOTVrTU85ZXNXVUhxVWd2TG4ySlJR?oc=5\" target=\"_blank\">NH투자·키움·코스콤, 정형증권 토큰화 3자 동맹 출범</a>&nbsp;&nbsp;<font col"
-    },
-    {
-      "title": "NH투자증권, 키움증권·코스콤과 정형증권 토큰화 공동 추진",
-      "source": "인더스트리뉴스",
-      "published_kst": "2026-12-03 11:47 KST",
-      "published_ts": 1796266067,
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5TUhWcmZETFRmWmc5QlJmSnpOd3lBN1lHTjIwTnJHZUxuWFB2ekJjNWNaaUdHNmZYckJtcFR0R3NLWEZvc3E5S0JxMXo0Um53M2Z3clN2YU80MWtSZWoxY1U4Z1YwTl9RWU14aWxTSXJIQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA5TUhWcmZETFRmWmc5QlJmSnpOd3lBN1lHTjIwTnJHZUxuWFB2ekJjNWNaaUdHNmZYckJtcFR0R3NLWEZvc3E5S0JxMXo0Um53M2Z3clN2YU80MWtSZWoxY1U4Z1YwTl9RWU14aWxTSXJIQQ?oc=5\" target=\"_blank\">NH투자증권, 키움증권·"
-    },
-    {
-      "title": "코스콤, NH·키움증권과 정형증권 토큰화 추진…내년 상품 발행 목표",
-      "source": "이코노미스트",
-      "published_kst": "2026-12-03 11:40 KST",
-      "published_ts": 1796265600,
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVFZpbVhjWFhNNVh4a2tDbmFKV1otWDVxTUVCZUtlM1FNVEoyNmgzY3dkNFNMdzctQkVWQldUZU5fRW1lZGRFbkc1bkJ3UGF4QUx1NlFyWjdocmVyOVBrY1Z3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVFZpbVhjWFhNNVh4a2tDbmFKV1otWDVxTUVCZUtlM1FNVEoyNmgzY3dkNFNMdzctQkVWQldUZU5fRW1lZGRFbkc1bkJ3UGF4QUx1NlFyWjdocmVyOVBrY1Z3?oc=5\" target=\"_blank\">코스콤, NH·키움증권과 정형증권 토큰화 추진…내년 상품 발행 "
+      "title": "주식 토큰화 ‘혁신 면제’ 수정 가능성 등장…SEC 위원 후보 “일몰 검토해야”",
+      "source": "블록미디어",
+      "published_kst": "2026-12-03 12:50 KST",
+      "published_ts": 1796269847,
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40NkpXek1rUV9UeHUzZFowMlY4UXE0aVJYZHozVnVtWjB6cE9GaFN2QUdNekppeU9JM3o0WTRMajFDMFB4bUtoOTFwdkJCeGZ6YlY0UFBZM1Y?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE40NkpXek1rUV9UeHUzZFowMlY4UXE0aVJYZHozVnVtWjB6cE9GaFN2QUdNekppeU9JM3o0WTRMajFDMFB4bUtoOTFwdkJCeGZ6YlY0UFBZM1Y?oc=5\" target=\"_blank\">주식 토큰화 ‘혁신 면제’ 수정 가능성 등장…SEC 위원 후보 “일몰 검토해야”</a>"
     },
     {
       "title": "[인터뷰] “토큰증권은 신사업이 아니라 생존 문제”…메리츠증권이 뛰어든 까닭",
@@ -243,22 +179,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwNDJnRGN1UjZnblNJclRLZ3BpQXUydnpGd2cwVWhyMFVqbWVKc29JUjJsU0dDZzNNZEV4T3pTeFZranI1bW1DNE4tekNLQmM?oc=5\" target=\"_blank\">[인터뷰] “토큰증권은 신사업이 아니라 생존 문제”…메리츠증권이 뛰어든 까닭</a>&nbsp;&nbsp;<f"
     },
     {
-      "title": "NH투자증권, 키움증권·코스콤과 '정형증권 토큰화' 공동 추진 MOU",
-      "source": "ER 이코노믹리뷰",
-      "published_kst": "2026-12-03 11:20 KST",
-      "published_ts": 1796264459,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJaHdHNkh0MThKRzkwTVNTYzVob3ptRnlyQW1wOTRTa2xaenpfd1NpS3VldUhCWXpQVTVlMTJBWENqU3hWT3NCQUZMNE0zc1ZhNFRqT0l0aGlNbmFrUTNqcnNqVmJnRG85WlJrMg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBJaHdHNkh0MThKRzkwTVNTYzVob3ptRnlyQW1wOTRTa2xaenpfd1NpS3VldUhCWXpQVTVlMTJBWENqU3hWT3NCQUZMNE0zc1ZhNFRqT0l0aGlNbmFrUTNqcnNqVmJnRG85WlJrMg?oc=5\" target=\"_blank\">NH투자증권, 키움증권·코스콤과 '정형"
-    },
-    {
-      "title": "키움證·NH투자證·코스콤, 토큰증권 활성화 업무협약 체결",
-      "source": "시사포커스",
-      "published_kst": "2026-12-03 11:18 KST",
-      "published_ts": 1796264312,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMHVVbmEyS1NwM2pUeGk2b3RlV3BWRmp4c2I0bjdSZFVJS29tWTBuUG11UjFTRkFPeTl2bFEtWm9zTkR0NXJvTVZ4WnQ5WmxFTUNLY2ZzNmV1cU1DYVVOekNNVHZ5ZTVUTlNpU3luZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMHVVbmEyS1NwM2pUeGk2b3RlV3BWRmp4c2I0bjdSZFVJS29tWTBuUG11UjFTRkFPeTl2bFEtWm9zTkR0NXJvTVZ4WnQ5WmxFTUNLY2ZzNmV1cU1DYVVOekNNVHZ5ZTVUTlNpU3luZw?oc=5\" target=\"_blank\">키움證·NH투자證·코스콤, 토큰"
-    },
-    {
       "title": "NH투자증권, 키움증권·코스콤과 ‘정형증권 토큰화 공동 추진’ 맞손",
       "source": "한국증권신문",
       "published_kst": "2026-12-03 11:11 KST",
@@ -267,28 +187,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1wa2dCQnZCajU4eUlUUFNiZlNONFRpYjZneWg5Um50OWYzSnB2aEtUWnVuVHNYY1pCZ2hJeFNuVUY4Z1lRdFp5UFNVWWdrY2dMUkptaHEzQmwtN2J4bVBibElEdmF6bU14WEkw?oc=5\" target=\"_blank\">NH투자증권, 키움증권·코스콤과 ‘정형증권"
     },
     {
-      "title": "코스콤·NH투자증권·키움증권, 정형증권 토큰화 MOU 체결",
-      "source": "전자신문",
-      "published_kst": "2026-12-03 11:00 KST",
-      "published_ts": 1796263247,
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb18tUW9XQ1prMXl6ZzJXV2JOOFBkdUc2cnBaTzVhZUVidGV6RVFpeXdtVmJRbUZyTjR3c3NEMy1HZUk4aXRzdzVWWXdSUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb18tUW9XQ1prMXl6ZzJXV2JOOFBkdUc2cnBaTzVhZUVidGV6RVFpeXdtVmJRbUZyTjR3c3NEMy1HZUk4aXRzdzVWWXdSUQ?oc=5\" target=\"_blank\">코스콤·NH투자증권·키움증권, 정형증권 토큰화 MOU 체결</a>&nbsp;&nbsp;<font color=\""
-    },
-    {
-      "title": "NH·키움·코스콤, 토큰증권 '맞손'…사모MMF부터 첫 발행",
-      "source": "머니투데이",
-      "published_kst": "2026-12-03 10:56 KST",
-      "published_ts": 1796262980,
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa2htTFFNazljQjdtSHlxeTkyRnJxQ05WLUIzcjAtal9qU0lNWEtJYWZNS0w2SkNyaEdGWElWMEhJZF9ZNHk0bEVnRXZPaVpWeHViRGdIS2REazVoNmFsa2xHVThxNHdV0gFuQVVfeXFMUFFsc0lsd0RqT29ROFcyMGpWY3hRRG5tSTJUYlZrSkU5MXU2NmVYUEZ0UHFiRUJ1eXc0VFB1U29RbmcxRGNneXNrUTk2RTNkb0Vrc1U2NUEtMnVIdWlzMjlnYXlyelVGd3YwWFFidWc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa2htTFFNazljQjdtSHlxeTkyRnJxQ05WLUIzcjAtal9qU0lNWEtJYWZNS0w2SkNyaEdGWElWMEhJZF9ZNHk0bEVnRXZPaVpWeHViRGdIS2REazVoNmFsa2xHVThxNHdV0gFuQVVfeXFMUFFsc0lsd0RqT29ROFcyMGpWY3hRRG5tSTJUYl"
-    },
-    {
-      "title": "키움증권, NH투자증권·코스콤과 토큰증권 활성화 추진",
-      "source": "뉴시안",
-      "published_kst": "2026-12-03 10:35 KST",
-      "published_ts": 1796261704,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBYUI3RUNtWGV4Y2NqMGJUVjhLN3dfVTh0UUZvV1NNa1lpWG9GVzRPLWhfOWNkWlJMMzZrUEQ4dDQ2UlEwbVloQ1ZOZ1ZMcVN1Wmw0OEpvS3BVT3Y2bHJFNndKd1R6QmVMcEszag?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBBYUI3RUNtWGV4Y2NqMGJUVjhLN3dfVTh0UUZvV1NNa1lpWG9GVzRPLWhfOWNkWlJMMzZrUEQ4dDQ2UlEwbVloQ1ZOZ1ZMcVN1Wmw0OEpvS3BVT3Y2bHJFNndKd1R6QmVMcEszag?oc=5\" target=\"_blank\">키움증권, NH투자증권·코스콤과 토큰증"
+      "title": "키움증권N·H투자증권·코스콤, 토큰증권 활성화 업무협약 체결…‘토큰증권 시대, MMF로 첫발’",
+      "source": "글로벌경제신문",
+      "published_kst": "2026-12-03 10:52 KST",
+      "published_ts": 1796262775,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LVXBVQVhPdWdEQmRPbU0tQzN5MEhQYjZtaDdTRXJFR29BRElKUUxidFlSSU81amo5ZTF5NHJwUDZ4QmdHWjhveUVESENMbjRfSEFTRzFiMWxDei14b2JYNldGdjgtTlp1TFJwNtIBcEFVX3lxTE91dkV5LW9qUVpZa1FqSlV3bDljSzAtSllLLUxBZ2VpbUVua2hKb1Vkd2ZieTEta1FjYXhEbUxLdnNXOXFMWTJQUFdPd2hKYldsOGxKemRlbTZqZW92eDFKcTVvWjRUMl9ZV0MxSi05LWY?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LVXBVQVhPdWdEQmRPbU0tQzN5MEhQYjZtaDdTRXJFR29BRElKUUxidFlSSU81amo5ZTF5NHJwUDZ4QmdHWjhveUVESENMbjRfSEFTRzFiMWxDei14b2JYNldGdjgtTlp1TFJwNtIBcEFVX3lxTE91dkV5LW9qUVpZa1FqSlV3bDljSzAtSl"
     },
     {
       "title": "NH농협은행·NH투자증권, 2027 부행장 인사 단행·키움증권-코스콤과 ‘정형증권 토큰화’ 공동 추진 MOU",
@@ -307,12 +211,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QekRtdXVZVGRtcGhJblVvTVkteGtYc3M5RGIzckVvU2RVZFl6dk51NnMtNDBRYjZGTm9DRTUyUy0tbTJ1a3dqc0t2Wnd4cVhRbkRVWlFpWXVtUQ?oc=5\" target=\"_blank\">코스콤, NH투자증권·키움증권과 정형증권 토큰화 맞손…내년 2월 상품 발행 목표<"
     },
     {
-      "title": "코스콤, NH투자증권·키움증권과 정형증권 토큰화 맞손…내년 2월 상품 발행 목표",
-      "source": "블루밍비트",
+      "title": "“사모 MMF 토큰증권 발행”…NH투자증권, 키움증권·코스콤과 맞손",
+      "source": "디지털데일리",
       "published_kst": "2026-12-03 10:29 KST",
-      "published_ts": 1796261397,
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05UmxROTVHOFdnNnFmSm5oTDRZanFITk45T0hfYTZfUnNEUU5HR3ViSWlYZ2k0NE94THFqVzEzYlR1c1Y3Z21uUnBNbGxSWWF3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE05UmxROTVHOFdnNnFmSm5oTDRZanFITk45T0hfYTZfUnNEUU5HR3ViSWlYZ2k0NE94THFqVzEzYlR1c1Y3Z21uUnBNbGxSWWF3?oc=5\" target=\"_blank\">코스콤, NH투자증권·키움증권과 정형증권 토큰화 맞손…내년 2월 상품 발행 목표</a>&nbsp;&nbsp"
+      "published_ts": 1796261364,
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sZk5ubnp0LUFUcGJqYW8yZUNfaG9uVWdSUTJXUmxYYWZfWUdNUkhScXg4dXRDX2dLUjZTRVNsREdpWjdYbU1WN1ktM01lX3ZNUmlfU1VfbVJiTzlFbldmdG96bnQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sZk5ubnp0LUFUcGJqYW8yZUNfaG9uVWdSUTJXUmxYYWZfWUdNUkhScXg4dXRDX2dLUjZTRVNsREdpWjdYbU1WN1ktM01lX3ZNUmlfU1VfbVJiTzlFbldmdG96bnQ?oc=5\" target=\"_blank\">“사모 MMF 토큰증권 발행”…NH투자증권, 키움증권·코스"
     },
     {
       "title": "[카드] 키움증권, NH투자증권·코스콤과 MMF 토큰화 추진…STO 사업 본격화",
@@ -323,84 +227,180 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5JN2JQMGVxS1VSVnEwSXFtSGs1Q2RLZVZHYVB3SzhudkdiVzhUY2lzbjRpaTFzNHpuLUJtQkduSFVURFh2Sl9xdDd4eEF4V183Uk5CNk0zWWVYVzNmNXV1cnJWb3FBS2o3dC1rMzEzQ2tPQQ?oc=5\" target=\"_blank\">[카드] 키움증권, NH"
     },
     {
-      "title": "키움·NH투자증권·코스콤, 정형증권 토큰 공동 발행 … 첫 타자는 사모 MMF",
-      "source": "뉴데일리 경제",
-      "published_kst": "2026-12-03 10:20 KST",
-      "published_ts": 1796260800,
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4X2NUMTlIMjdOZHo5Qm9yUkJsNEg2QUV6ZWVRUGZkeUVZVlRzSkZqQlVnc0lqZ0hFX0xnVFNYZ2ZjazRFeWtWallRUlQ3VE9aTTZHUXFobl8zeXBKQWJxSXRSQUtwcUtacUxabGh4RGVYLUVaZ0QyNHNMVdIBgAFBVV95cUxNakFncnZGcDBSU1FWWTFwaHl1cm5mNzUzcDdFTV8wNHhmcENKaDR6cHhGRVk5bG1ZaDRpVkR1Rjg5TkdNX2RUUnMwM2dSSzIwWjFsTHdicWN3bnNRVnZReWdScWE4WjNTa2l2OFA0d01oblpQNU9KNkRiWHhTbGh2bg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFA4X2NUMTlIMjdOZHo5Qm9yUkJsNEg2QUV6ZWVRUGZkeUVZVlRzSkZqQlVnc0lqZ0hFX0xnVFNYZ2ZjazRFeWtWallRUlQ3VE9aTTZHUXFobl8zeXBKQWJxSXRSQUtwcUtacUxabGh4RGVYLUVaZ0QyNHNMVdIBgAFBVV95cUxNakFncnZGcD"
+      "title": "키움증권, NH투자증권·코스콤과 토큰증권 활성화 MOU 체결",
+      "source": "CEO스코어데일리",
+      "published_kst": "2026-12-03 10:10 KST",
+      "published_ts": 1796260258,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTHdRd0pvMWVfOGQ3dGs5TW4tYjNxRkNZZnJHOTNqLXJEalc5MzZwdmN1aDNQR1JoV19ZNFF5WXVoRVlHMTBHRllMUFhJQ09Eb3pSR1NWOXZ6bWZUSHdpajhiazVJaXhS?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTHdRd0pvMWVfOGQ3dGs5TW4tYjNxRkNZZnJHOTNqLXJEalc5MzZwdmN1aDNQR1JoV19ZNFF5WXVoRVlHMTBHRllMUFhJQ09Eb3pSR1NWOXZ6bWZUSHdpajhiazVJaXhS?oc=5\" target=\"_blank\">키움증권, NH투자증권·코스콤과 토큰증권 활성화 "
     },
     {
-      "title": "NH·키움증권, 내년 2월 사모 MMF 토큰 발행 추진",
-      "source": "뉴스핌",
-      "published_kst": "2026-12-03 10:19 KST",
-      "published_ts": 1796260740,
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KaTYteHJpUUVteFNvcUg1dlpxemZlMGFwVVpzZGFzbUlmQTlNM1BsRHBZTmNZYUlNREowREVPOFl5RXRPdXZ4SnBJaE5VZUNFQklaRXF5dGFlcVpY?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KaTYteHJpUUVteFNvcUg1dlpxemZlMGFwVVpzZGFzbUlmQTlNM1BsRHBZTmNZYUlNREowREVPOFl5RXRPdXZ4SnBJaE5VZUNFQklaRXF5dGFlcVpY?oc=5\" target=\"_blank\">NH·키움증권, 내년 2월 사모 MMF 토큰 발행 추진</a>&nbsp;&nb"
+      "title": "코스콤·NH투자·키움증권, MMF·사모채권 토큰화 사업 협력",
+      "source": "연합뉴스",
+      "published_kst": "2026-12-03 09:47 KST",
+      "published_ts": 1796258854,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lY0hiNzZjT2YyRkxTcmZGOEx6SVdSbV80Z2dtcklfeVFJckl6X3lDRWdGTHI4bEZMQUhKMW9oNlljblBGZ0lUX0IwSnhzOERHcnJqdF80bzlETFFwWnhCONIBYEFVX3lxTE9lY0hiNzZjT2YyRkxTcmZGOEx6SVdSbV80Z2dtcklfeVFJckl6X3lDRWdGTHI4bEZMQUhKMW9oNlljblBGZ0lUX0IwSnhzOERHcnJqdF80bzlETFFwWnhCOA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lY0hiNzZjT2YyRkxTcmZGOEx6SVdSbV80Z2dtcklfeVFJckl6X3lDRWdGTHI4bEZMQUhKMW9oNlljblBGZ0lUX0IwSnhzOERHcnJqdF80bzlETFFwWnhCONIBYEFVX3lxTE9lY0hiNzZjT2YyRkxTcmZGOEx6SVdSbV80Z2dtcklfeVFJck"
     },
     {
-      "title": "키움증권, NH투자증권·코스콤과 토큰증권 활성화 업무협약",
+      "title": "NH투자증권, 키움증권·코스콤과 맞손…'정형증권 토큰화' 공동 추진",
+      "source": "이데일리",
+      "published_kst": "2026-12-03 09:37 KST",
+      "published_ts": 1796258252,
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTRVTHp2eXQ2UXFWZjhiOG1XSnA2LXNzME82ZWZPcHlNeVdHUEpraWRHZHBNOWRVZVJCeUg5blVMOFEwSTF2V1lJYlppNVAwNWxFMzRHZW9fVFRvZHVldGR2aTQ3enEwU3JUQUxFLXJOZFZ4ZktJOEl6M0t4dGF6ZQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTRVTHp2eXQ2UXFWZjhiOG1XSnA2LXNzME82ZWZPcHlNeVdHUEpraWRHZHBNOWRVZVJCeUg5blVMOFEwSTF2V1lJYlppNVAwNWxFMzRHZW9fVFRvZHVldGR2aTQ3enEwU3JUQUxFLXJOZFZ4ZktJOEl6M0t4dGF6ZQ?oc=5\" target=\"_"
+    },
+    {
+      "title": "키움·NH투자증권·코스콤, 토큰증권 활성화 맞손",
+      "source": "뉴스포스트",
+      "published_kst": "2026-12-03 09:27 KST",
+      "published_ts": 1796257655,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRVVmRWZ4bUtLZFA0aU1BYU9RMnFrZ29nNHBJQWtxSlg0ejV6dUplQVFtS3MxbnpNSk5zTkNXa3J6VW9qcjlaaUp4aWNpQV82OHJ1MnV3dUpxVGZWQXczaFV0ODl5dHFnZmc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRVVmRWZ4bUtLZFA0aU1BYU9RMnFrZ29nNHBJQWtxSlg0ejV6dUplQVFtS3MxbnpNSk5zTkNXa3J6VW9qcjlaaUp4aWNpQV82OHJ1MnV3dUpxVGZWQXczaFV0ODl5dHFnZmc?oc=5\" target=\"_blank\">키움·NH투자증권·코스콤, 토큰증권 활성화 "
+    },
+    {
+      "title": "키움·NH투자·코스콤, 토큰증권 생태계 구축 맞손…‘MMF 토큰화’ 추진",
+      "source": "글로벌이코노믹",
+      "published_kst": "2026-12-03 09:26 KST",
+      "published_ts": 1796257566,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3RhR0M0eDl6S3ZPa0lxTEcwVEdSZnNxNUpCaThPUGt6NTQ2RFl4X3NZR2pIQlhPTklLMVpMZmdvZzdCVmVKZTA4dV9KV21IMElwTTlYbUUwVDdHRDA4R1ZrcHNlLXRVWlFvYS1XMlluMWVuU25fUVRCMGlSMldEOU1fMzA3SUV4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3RhR0M0eDl6S3ZPa0lxTEcwVEdSZnNxNUpCaThPUGt6NTQ2RFl4X3NZR2pIQlhPTklLMVpMZmdvZzdCVmVKZTA4dV9KV21IMElwTTlYbUUwVDdHRDA4R1ZrcHNlLXRVWlFvYS1XMlluMWVuU25fUVRCMGlSMldEOU1fMzA3SUV4?oc=5\""
+    },
+    {
+      "title": "코스콤, NH투자증권·키움증권과 업무협약…정형증권 토큰화 사업 협력",
       "source": "아시아경제",
-      "published_kst": "2026-12-03 10:12 KST",
-      "published_ts": 1796260355,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lMXdSMlNNZW80V0dGeWdObjUyLS1IV3VwdFlCME9WSHdlLU9GejNDSDZDN0Vad3VVY0JqM2NHRTVxMHJfSE9PbHdPcWtyTzFNVkt6VTVYYVBHbTNiWlR1eg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lMXdSMlNNZW80V0dGeWdObjUyLS1IV3VwdFlCME9WSHdlLU9GejNDSDZDN0Vad3VVY0JqM2NHRTVxMHJfSE9PbHdPcWtyTzFNVkt6VTVYYVBHbTNiWlR1eg?oc=5\" target=\"_blank\">키움증권, NH투자증권·코스콤과 토큰증권 활성화 업무협약</a>&n"
+      "published_kst": "2026-12-03 09:23 KST",
+      "published_ts": 1796257436,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRTNCTHE3alJMc0gyMWV1Z3g3U1J6aEREWF9qQ3Z5enlIZXNlY21FYno1RVZud3NaSjNMOU9VeGpRWDhCa0JTV0pJdDBZN0ctQ0lNNjhMWVd0R0ViaEZwWQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRTNCTHE3alJMc0gyMWV1Z3g3U1J6aEREWF9qQ3Z5enlIZXNlY21FYno1RVZud3NaSjNMOU9VeGpRWDhCa0JTV0pJdDBZN0ctQ0lNNjhMWVd0R0ViaEZwWQ?oc=5\" target=\"_blank\">코스콤, NH투자증권·키움증권과 업무협약…정형증권 토큰화 사업 협력"
     },
     {
-      "title": "키움·NH투자증권·코스콤, MMF 토큰화 추진…내년 2월 상품 발행 목표 By EBN",
-      "source": "Investing.com 한국어",
-      "published_kst": "2026-12-03 10:12 KST",
-      "published_ts": 1796260320,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ncVBKMElXY2hPbk1NNTdEc3ZjOUtCVnBrTUJqLXpsLXFhbi1DWnlHZ1VodHZ5YjQ4bEs0alB1MXZIcGY5eTg0bFczdExwSWNXNFhtSi1YNFVYYkcxNlpaZXc2THJTcHFFTHFvamJQbEg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1ncVBKMElXY2hPbk1NNTdEc3ZjOUtCVnBrTUJqLXpsLXFhbi1DWnlHZ1VodHZ5YjQ4bEs0alB1MXZIcGY5eTg0bFczdExwSWNXNFhtSi1YNFVYYkcxNlpaZXc2THJTcHFFTHFvamJQbEg?oc=5\" target=\"_blank\">키움·NH투자증권·코스콤, M"
+      "title": "美 증권 인프라 '알파카', 토큰화 주식 직접 보관·청산한다",
+      "source": "지디넷코리아",
+      "published_kst": "2026-12-03 08:59 KST",
+      "published_ts": 1796255999,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWnN3TmNLQ2dYa1BWZVVhSVZCaUFZYjBfa0JkQ0dJUjhySDU4WWZjeE5XdmxVZGp3a2RaeENJaEVlOFlRTjdsTGhMTF9adUxPa3NRNW1R?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWnN3TmNLQ2dYa1BWZVVhSVZCaUFZYjBfa0JkQ0dJUjhySDU4WWZjeE5XdmxVZGp3a2RaeENJaEVlOFlRTjdsTGhMTF9adUxPa3NRNW1R?oc=5\" target=\"_blank\">美 증권 인프라 '알파카', 토큰화 주식 직접 보관·청산한다</a>&nbsp;&nbsp;<f"
     },
     {
-      "title": "STO 시대 두 달 앞으로…증권사 ‘합종연횡’ 속 시장 선점 경쟁",
-      "source": "뉴스투데이",
-      "published_kst": "2026-12-03 10:10 KST",
-      "published_ts": 1796260200,
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54ckRrWWJBWHh1WExkZUFpOG9rWjBJbHdrOE0yTU5rc0o5MGRaY3BKT0FpM0ZiazVNUTE0aWdGNm9qMzVPS2p6cEc0R0FjdThUcV9GM3NQOFI0dWd5Y1E?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE54ckRrWWJBWHh1WExkZUFpOG9rWjBJbHdrOE0yTU5rc0o5MGRaY3BKT0FpM0ZiazVNUTE0aWdGNm9qMzVPS2p6cEc0R0FjdThUcV9GM3NQOFI0dWd5Y1E?oc=5\" target=\"_blank\">STO 시대 두 달 앞으로…증권사 ‘합종연횡’ 속 시장 선점 경쟁</a>"
+      "title": "\"美 SEC 위원 지명자들, 주식 토큰화 '혁신면제' 놓고 이견\"",
+      "source": "디지털애셋",
+      "published_kst": "2026-12-03 08:17 KST",
+      "published_ts": 1796253420,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVQ0lZQTBwdmpOTVMwaXUwRGZGN1pNMWNqU0NEWmhkRHJ5dVUyN256TzBfTm1ROEpFN2hiY2VrN0R6TmwtaEpKV3RuQ3ktODlpWGtrdThibGVIOURuNm9qaW5jUGplX21UX2pEamRHQ055dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBVQ0lZQTBwdmpOTVMwaXUwRGZGN1pNMWNqU0NEWmhkRHJ5dVUyN256TzBfTm1ROEpFN2hiY2VrN0R6TmwtaEpKV3RuQ3ktODlpWGtrdThibGVIOURuNm9qaW5jUGplX21UX2pEamRHQ055dw?oc=5\" target=\"_blank\">\"美 SEC 위원 지명자"
     },
     {
-      "title": "NH투자증권, 키움증권·코스콤과 정형증권 토큰화 추진",
-      "source": "핀포인트뉴스",
-      "published_kst": "2026-12-03 10:10 KST",
-      "published_ts": 1796260200,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVTXR0RUlEemcwaHJVTXhyUFZKdVZqeFlNV2FfeWUwUDdFVXZVUGMxM2p0WmZVNVhsN3NUQTh2OTNWME5yZlRXWUdNY1E4SG95RVlIcTI5OHptdEtYaERQYnNtdExQYlV4U2hfMi1BLXNNX2PSAXdBVV95cUxQS0tPcDAtRm5JV1pJRGs2SXdONC1XSnpVUzcyMjZpQ2NRWVYwaWtSNkRtRVd2OTBseTQweGluaEdHc05welZpUXZBVXFIMUJ3UGdWRS11LWhYSkljRTJxNzZMNkFPaThydWRveXc2Vkp0LXdYLUpERQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBVTXR0RUlEemcwaHJVTXhyUFZKdVZqeFlNV2FfeWUwUDdFVXZVUGMxM2p0WmZVNVhsN3NUQTh2OTNWME5yZlRXWUdNY1E4SG95RVlIcTI5OHptdEtYaERQYnNtdExQYlV4U2hfMi1BLXNNX2PSAXdBVV95cUxQS0tPcDAtRm5JV1pJRGs2SX"
+      "title": "[이슈] 토큰증권 선점 경쟁 본격화 ··· 금융사 동맹도 가속",
+      "source": "데이터솜",
+      "published_kst": "2026-12-03 07:59 KST",
+      "published_ts": 1796252340,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNSmRSLXB2VmFSVWk4SnJPRnFoV0RmLUlRb1U5YUM0MGE5RkxCSkYzamJJM2JCd24wNXFKcFZsWFBKUUJfYnJFaTNJWm9sd21CYjcwWTFtWTJiVmVCem1XMkpjYjZBemRUYXRTcdIBcEFVX3lxTE55WnNmMUZSZDhCMDM4VkNMVWtvLURGQ3RCRHJxUXNKS2FSaUFOZ1NoZkpHcko1SGJYWUU0TWRJdHpNYnN0eURKdWxkUF9UTkl0VFpqUl9RTkpaUVJhZXRuRGUwcEtKTE1OVjl4S1FFcm0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBNSmRSLXB2VmFSVWk4SnJPRnFoV0RmLUlRb1U5YUM0MGE5RkxCSkYzamJJM2JCd24wNXFKcFZsWFBKUUJfYnJFaTNJWm9sd21CYjcwWTFtWTJiVmVCem1XMkpjYjZBemRUYXRTcdIBcEFVX3lxTE55WnNmMUZSZDhCMDM4VkNMVWtvLURGQ3"
     },
     {
-      "title": "NH투자증권·키움증권·코스콤, 정형증권 토큰화 공동 추진 MOU 체결",
-      "source": "PRESS9",
-      "published_kst": "2026-12-03 10:05 KST",
-      "published_ts": 1796259913,
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KWE5GUVAxZngxZXVfdHNrVXhiT3BXZi1KY3dmcXJjUV90MVA1NjlDQ3VtblZXX3hKLW85NlVrcFVXMy1EdXhMQW9nYy1QSVNXUlIyZWIwdkpGSU1qaDVzT3l3VTY?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KWE5GUVAxZngxZXVfdHNrVXhiT3BXZi1KY3dmcXJjUV90MVA1NjlDQ3VtblZXX3hKLW85NlVrcFVXMy1EdXhMQW9nYy1QSVNXUlIyZWIwdkpGSU1qaDVzT3l3VTY?oc=5\" target=\"_blank\">NH투자증권·키움증권·코스콤, 정형증권 토큰화 공동 추진 "
+      "title": "키움증권, 코인 지갑 출시 준비…NH·코스콤과 토큰증권 사업도 추진",
+      "source": "블루밍비트",
+      "published_kst": "2026-12-03 07:40 KST",
+      "published_ts": 1796251246,
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15dHV4ZmhRUkkzY1RqVVg4OFZFbTVCaU8tN1M3UlNlbE9nLUM3UGVFQWlyMjUxMlBpLXkyMDFPaGd0YWNxUkwwTHVFZy1ES2Vk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE15dHV4ZmhRUkkzY1RqVVg4OFZFbTVCaU8tN1M3UlNlbE9nLUM3UGVFQWlyMjUxMlBpLXkyMDFPaGd0YWNxUkwwTHVFZy1ES2Vk?oc=5\" target=\"_blank\">키움증권, 코인 지갑 출시 준비…NH·코스콤과 토큰증권 사업도 추진</a>&nbsp;&nbsp;<font "
     },
     {
-      "title": "NH투자증권·키움증권, '정형증권 토큰화' 공동 추진",
-      "source": "스마트투데이",
-      "published_kst": "2026-12-03 10:01 KST",
-      "published_ts": 1796259660,
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bFBMTmVLN0ZCUXpwY1hTdU5WT0hjRTVPU3NoUmxna2pRLTFIczR4c3dlUHhuclJ4bHlMQVB2dmFsaU5rY3pIMTctazFQUW52TlBZVHNMZVpWcEg3djNV?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bFBMTmVLN0ZCUXpwY1hTdU5WT0hjRTVPU3NoUmxna2pRLTFIczR4c3dlUHhuclJ4bHlMQVB2dmFsaU5rY3pIMTctazFQUW52TlBZVHNMZVpWcEg3djNV?oc=5\" target=\"_blank\">NH투자증권·키움증권, '정형증권 토큰화' 공동 추진</a>&nbsp;"
-    },
-    {
-      "title": "토큰증권 시대 '눈앞'…키움·NH투자증권·코스콤, MMF 토큰화 맞손",
+      "title": "\"개미들만으로 세계 2위였던 韓 코인시장…다음 열쇠는 '금가분리 완화'\"[2027 코인 전망③]",
       "source": "뉴시스",
-      "published_kst": "2026-12-03 09:59 KST",
-      "published_ts": 1796259596,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04U1JrRjkzR3dsTHdNNnBMTkYxRklMOVJ5TWstX2ozMnJtdjkzQVdqNmlrZDJRamtNNXhmMFNhMTZYV0x2eWxBOHEwc2k3bFo1SjBKV25EMGZlTEhRSngzS9IBeEFVX3lxTE82VWMyMGNZcjlOM2pKbVJhei10bTYyUUJWUmZrMWo5Q0I3OHpzbGYtY2RyZTMyOXVBc1FIa05jZ0hSMXRYSzNWa2Fjd2FlX0NfMkUxQmpseHhWSXl4MWJwd3VUX0tXaEliVmh0cGVlSWNmWkZqWUpFTg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE04U1JrRjkzR3dsTHdNNnBMTkYxRklMOVJ5TWstX2ozMnJtdjkzQVdqNmlrZDJRamtNNXhmMFNhMTZYV0x2eWxBOHEwc2k3bFo1SjBKV25EMGZlTEhRSngzS9IBeEFVX3lxTE82VWMyMGNZcjlOM2pKbVJhei10bTYyUUJWUmZrMWo5Q0I3OH"
+      "published_kst": "2026-12-03 07:00 KST",
+      "published_ts": 1796248800,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OX3dqMXZOdlVKdkZxNHJnbXZZaTRRTGZGVXN3Z1hDc0QwdHZuRUtaSS1RZVkydDFORlc4YUktbzl0OE1sbkkxYXp1MkpsZFNaMHE0YkJWRnVHeXJRcVBsV9IBeEFVX3lxTFBVSVBfeTZ1aWZoMDBHUDRWRmhHbWszakxnU0FDV1lYTUVrQ1FkbXJfUy00RlpnM1I1LXplaUh5M2JvcDNUR1lLUDY5UDljQ2FDY0hNalVuaXVPTFFCUTRjVzhDTVc0b2U4WnRuMHdTVFhYRzJVU1JURw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OX3dqMXZOdlVKdkZxNHJnbXZZaTRRTGZGVXN3Z1hDc0QwdHZuRUtaSS1RZVkydDFORlc4YUktbzl0OE1sbkkxYXp1MkpsZFNaMHE0YkJWRnVHeXJRcVBsV9IBeEFVX3lxTFBVSVBfeTZ1aWZoMDBHUDRWRmhHbWszakxnU0FDV1lYTUVrQ1"
     },
     {
-      "title": "NH투자증권-키움증권-코스콤, '정형증권 토큰화' 공동추진한다",
-      "source": "인더뉴스",
-      "published_kst": "2026-12-03 09:59 KST",
-      "published_ts": 1796259581,
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZMElIUktsdnNiWDVhWjNKN0h2c2NCVzNZYkZXRW1pMVVmM0RVcXZYMi1IM3dTb1FFMWw4TFJ2TkdxTlYzbnVjUFd0Tzh2UnJja1BjZE04aXJ4T3F2MHp0LW5yS2c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZMElIUktsdnNiWDVhWjNKN0h2c2NCVzNZYkZXRW1pMVVmM0RVcXZYMi1IM3dTb1FFMWw4TFJ2TkdxTlYzbnVjUFd0Tzh2UnJja1BjZE04aXJ4T3F2MHp0LW5yS2c?oc=5\" target=\"_blank\">NH투자증권-키움증권-코스콤, '정형증권 토큰화' 공동추진"
+      "title": "알파카, 미 FINRA 승인 획득…증권사·핀테크 수백 곳에 토큰화 주식 공급 가능성",
+      "source": "CoinDesk",
+      "published_kst": "2026-12-02 23:00 KST",
+      "published_ts": 1796220000,
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWhaTXk1eTZpQ1otc1F6UV9IbGNneXV2ZWM4bzBSRmJSd1poeE54eVdQTU02VUVFTm92Uk9aQXVFQkhuLTlpMUJ5R0ViUGJibTVmNElGMHVEcW1tVUF4M2dhNkVvbEdHaEZMdnVOZDNOdWpMeC1KOE52c2ExXzdhMXIxckJSVTI0RFNELVowbTR2cUZ3ektaSXJtU3NydXg3bW1BQzRyZjRzLUotU2tESTFVUE4yX3F2M0xxVUMxclFrYnpsTG15N2hKdWRFUWM1Rnc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWhaTXk1eTZpQ1otc1F6UV9IbGNneXV2ZWM4bzBSRmJSd1poeE54eVdQTU02VUVFTm92Uk9aQXVFQkhuLTlpMUJ5R0ViUGJibTVmNElGMHVEcW1tVUF4M2dhNkVvbEdHaEZMdnVOZDNOdWpMeC1KOE52c2ExXzdhMXIxckJSVTI0RFNELV"
+    },
+    {
+      "title": "각자도생 끝났다…증권사들, 토큰증권 '동맹 경쟁' 점화",
+      "source": "글로벌이코노믹",
+      "published_kst": "2026-12-02 15:49 KST",
+      "published_ts": 1796194178,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFpLR244c2ZWZkpPckJBUl9mNFdLUmpsdmFfeUo4NWQ0MWhWRndfWmJrLXVaQmwyMFZTdTNsZTlObl83eWJmM3oyaFdDMlNhRWRuNnk5a1U3QlIzQ3c0SW94bWhMcXJqaWJKQkpGN2hBenhDZ1ZlM0ZEUWhIZ0JsMEdUdGFHWjFk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFpLR244c2ZWZkpPckJBUl9mNFdLUmpsdmFfeUo4NWQ0MWhWRndfWmJrLXVaQmwyMFZTdTNsZTlObl83eWJmM3oyaFdDMlNhRWRuNnk5a1U3QlIzQ3c0SW94bWhMcXJqaWJKQkpGN2hBenhDZ1ZlM0ZEUWhIZ0JsMEdUdGFHWjFk?oc=5\""
+    },
+    {
+      "title": "“증권사 미래, 블록체인에 달렸다” [2027 대예측포럼]",
+      "source": "매일경제",
+      "published_kst": "2026-12-01 19:07 KST",
+      "published_ts": 1796119622,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZVVGZ3FPdjRvZ1ZtTXljZV9DbEJiQVN5RVZwQWJHMUdtUGFLQ3Yzel9MZ0VqdVBCQlQ4d0JrOGZqQmFpVWxVdUc2c2NQWWxzd3lHWE9B?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZVVGZ3FPdjRvZ1ZtTXljZV9DbEJiQVN5RVZwQWJHMUdtUGFLQ3Yzel9MZ0VqdVBCQlQ4d0JrOGZqQmFpVWxVdUc2c2NQWWxzd3lHWE9B?oc=5\" target=\"_blank\">“증권사 미래, 블록체인에 달렸다” [2027 대예측포럼]</a>&nbsp;&nbsp;<fo"
+    },
+    {
+      "title": "한화투자증권·KB증권, 토큰증권 사업 협력 맞손",
+      "source": "마켓인",
+      "published_kst": "2026-12-01 18:05 KST",
+      "published_ts": 1796115928,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FV3Y2Y1Q1d3ZMY3RmRWZBQ0k1VzRqOXYzSVV3dzlxUzlJNGpHWUg2SWNhT3FtQWc4amtRcUx2aHktZ043aUw4dDFiOXp2YlJ5R3pNMXVwTXFBYmpXdldJSExkcWIzU2ZWbWFkclJwOXlEWVk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1FV3Y2Y1Q1d3ZMY3RmRWZBQ0k1VzRqOXYzSVV3dzlxUzlJNGpHWUg2SWNhT3FtQWc4amtRcUx2aHktZ043aUw4dDFiOXp2YlJ5R3pNMXVwTXFBYmpXdldJSExkcWIzU2ZWbWFkclJwOXlEWVk?oc=5\" target=\"_blank\">한화투자증권·KB증권,"
+    },
+    {
+      "title": "KB증권·한화투자증권 손잡았다…토큰증권 시장 공략 본격화",
+      "source": "매일경제",
+      "published_kst": "2026-12-01 16:29 KST",
+      "published_ts": 1796110158,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6ZmZFSXpuS2MxNVBhSjFWZGluOUloM3hNa2NTakY4cl9zRGVwS0dGNkVRd3FRZksxcWl0amZsWERRa3hLbndTaDZrSlFPWXJwdFE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6ZmZFSXpuS2MxNVBhSjFWZGluOUloM3hNa2NTakY4cl9zRGVwS0dGNkVRd3FRZksxcWl0amZsWERRa3hLbndTaDZrSlFPWXJwdFE?oc=5\" target=\"_blank\">KB증권·한화투자증권 손잡았다…토큰증권 시장 공략 본격화</a>&nbsp;&nbsp;<font col"
+    },
+    {
+      "title": "[마켓H] 삼성증권, 디지털자산·IMA 넘본다…성장동력 확보 총력",
+      "source": "한스경제",
+      "published_kst": "2026-12-01 15:20 KST",
+      "published_ts": 1796106010,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FWldyZ05wallmRHJBSHFzUjlqaFZzdnpSNG9HdUdpOW9kZ09ZdFQ2aFNPMDU5MXVldFZsUy0tZVkxbzM5MEp6QVd3Wm5OeXh6OC15ZkUwQi1uaGFuZlU4eTZDSjdTRGR3em9N0gFvQVVfeXFMUHBoWmZ4b0xzc2lXbkpPMHNlQ1FveWgxZlRzVXItNm5mZ21wWGx5cUswWlJGMUR5aUFiYWJqXzJMd1BMOE9YNEJkMlJ3aEdOV2JtaEl5amRtTmp1emVFOEhMRkhOcGFPWEF0bXFCQVU4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5FWldyZ05wallmRHJBSHFzUjlqaFZzdnpSNG9HdUdpOW9kZ09ZdFQ2aFNPMDU5MXVldFZsUy0tZVkxbzM5MEp6QVd3Wm5OeXh6OC15ZkUwQi1uaGFuZlU4eTZDSjdTRGR3em9N0gFvQVVfeXFMUHBoWmZ4b0xzc2lXbkpPMHNlQ1FveWgxZl"
+    },
+    {
+      "title": "토큰증권 뛰어드는 금융사들…'돈 되는 모델' 찾기는 아직",
+      "source": "뉴스핌",
+      "published_kst": "2026-12-01 15:16 KST",
+      "published_ts": 1796105760,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tWWo2ZGMyUmJRR01pRlNhZVVkSnAzOUFPajRDaVlZYnpZaHYyQVZjM00xTWkydXpqNngyT3l0N193eW9fUWtiaVhvLVlyQ2tuXzRnNFBwMTFRMF8z?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tWWo2ZGMyUmJRR01pRlNhZVVkSnAzOUFPajRDaVlZYnpZaHYyQVZjM00xTWkydXpqNngyT3l0N193eW9fUWtiaVhvLVlyQ2tuXzRnNFBwMTFRMF8z?oc=5\" target=\"_blank\">토큰증권 뛰어드는 금융사들…'돈 되는 모델' 찾기는 아직</a>&nbsp;&n"
+    },
+    {
+      "title": "KB·한화證, 토큰증권 컨소시엄 협약 체결",
+      "source": "한국경제",
+      "published_kst": "2026-12-01 14:38 KST",
+      "published_ts": 1796103486,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcmo1NEJOZlBDM1RYRW8xZVhlSGtTR1ZWazBoYUZUZzJSSzhsenRVQ2FiVUFWWHdPUWJ2NEpzZW5UejdjYk1SNTQya2lrdGswaEtDWVNEVHdyZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcmo1NEJOZlBDM1RYRW8xZVhlSGtTR1ZWazBoYUZUZzJSSzhsenRVQ2FiVUFWWHdPUWJ2NEpzZW5UejdjYk1SNTQya2lrdGswaEtDWVNEVHdyZw?oc=5\" target=\"_blank\">KB·한화證, 토큰증권 컨소시엄 협약 체결</a>&nbsp;&nbsp;<font "
+    },
+    {
+      "title": "증권사도 가상자산 수탁업 진출 가능…디지털자산법에 금융권 '새 판'",
+      "source": "조세일보",
+      "published_kst": "2026-12-01 14:32 KST",
+      "published_ts": 1796103161,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QZW85bGJkX1FoVDMyQUo4aEl2YW1ISnZmYjl2UHZ5MmFtVGlraU1jNG9ybDFkYWlYdXpWREY4QjNxV29KOTl5Uk5KOXJNQ04yQ1FaaERhXzJMOHNST2VF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QZW85bGJkX1FoVDMyQUo4aEl2YW1ISnZmYjl2UHZ5MmFtVGlraU1jNG9ybDFkYWlYdXpWREY4QjNxV29KOTl5Uk5KOXJNQ04yQ1FaaERhXzJMOHNST2VF?oc=5\" target=\"_blank\">증권사도 가상자산 수탁업 진출 가능…디지털자산법에 금융권 '새 판'</"
+    },
+    {
+      "title": "KB증권·한화투자증권, 토큰증권 동맹…인프라·상품 공동 공략",
+      "source": "헤럴드경제",
+      "published_kst": "2026-12-01 14:29 KST",
+      "published_ts": 1796102967,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zenpQb2hGOVpHNllWVXZGLWlHNGZUc2lxQzJrMFk0SnFMT0pUOU5tOEFhTHduUHRGYlNrUmhUdDZQX1I0SzFPLXQ3dS1FdkVXMFZTdmtB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zenpQb2hGOVpHNllWVXZGLWlHNGZUc2lxQzJrMFk0SnFMT0pUOU5tOEFhTHduUHRGYlNrUmhUdDZQX1I0SzFPLXQ3dS1FdkVXMFZTdmtB?oc=5\" target=\"_blank\">KB증권·한화투자증권, 토큰증권 동맹…인프라·상품 공동 공략</a>&nbsp;&nbsp;<f"
+    },
+    {
+      "title": "한화투자증권, KB증권과 토큰증권 사업 협력 맞손",
+      "source": "뉴시스",
+      "published_kst": "2026-12-01 14:26 KST",
+      "published_ts": 1796102772,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuckdtZ2JMbVk1STVob1NhdkpPN0ZITi15VkZXdVhkc0Q2d2haVVZBQTNGaEtsR2pMTUNSQ2V5MllFWDQ0eTMzbkMzNHdzZmpZZXlaOVg3WU9KamFNRmZNWNIBeEFVX3lxTE9Ib2tyT2dyOVNiZnZoa1h1TC1fVnFwWG5hcW9xdnN4bXBuRzhkZ2hkT0U2cnBVSjd5SFlrYkhjaW9kV2JLVUl5VEdqWVpjTzNHZjB0Qk9aczdRc2Z3dEloVUhiT1ZGRWk1WlFNaGFRNHFMMUpEUVgtcA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuckdtZ2JMbVk1STVob1NhdkpPN0ZITi15VkZXdVhkc0Q2d2haVVZBQTNGaEtsR2pMTUNSQ2V5MllFWDQ0eTMzbkMzNHdzZmpZZXlaOVg3WU9KamFNRmZNWNIBeEFVX3lxTE9Ib2tyT2dyOVNiZnZoa1h1TC1fVnFwWG5hcW9xdnN4bXBuRz"
     }
   ]
 }
