@@ -1,5 +1,406 @@
 {
   "query": "증권 디지털 OR STO OR 토큰증권 OR 토큰화 OR 디지털자산 OR 디지털채권",
-  "generated_kst": "2026-12-12 21:16 KST",
-  "items": []
+  "generated_kst": "2026-12-13 18:57 KST",
+  "items": [
+    {
+      "title": "美 SEC, 증권사 가상자산 커스터디 길 연다…규칙 개정 발표",
+      "source": "디지털투데이",
+      "published_kst": "2026-12-13 17:55 KST",
+      "published_ts": 1797152118,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1raUlRU2NrX1N2VElUUXk2SzVlV2IzcV9JYmZLRHNmV0gtc2tJaUNTeGxBamZwcVhxeEc1ZTYwVjg2Q3N1dkN6azN5VFA1Q1I2TU84cC1lT2Fub1J1QUxmWVd4RlJaT19kNElrMkNVZDlVSUk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1raUlRU2NrX1N2VElUUXk2SzVlV2IzcV9JYmZLRHNmV0gtc2tJaUNTeGxBamZwcVhxeEc1ZTYwVjg2Q3N1dkN6azN5VFA1Q1I2TU84cC1lT2Fub1J1QUxmWVd4RlJaT19kNElrMkNVZDlVSUk?oc=5\" target=\"_blank\">美 SEC, 증권사 가"
+    },
+    {
+      "title": "[STO NEWS] 금융위, 토큰증권 법 시행 전 사전 통지 인정 추진…17일 비금전신탁 수익증권 공청회",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_kst": "2026-12-13 12:14 KST",
+      "published_ts": 1797131691,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLaENoM3kteUlIejBzU1hFX1VNem5DQ1NfSTJkNXNyQjc5bnI5dFFhVFFkMVc0cl9GT0F2QUh5cWk3U3J5ZzhKTDNrMUo2OHRjaUN1WWxGemlFOEtqU3NlOVpVUkFLSkdSOWtpbFJsRW0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBLaENoM3kteUlIejBzU1hFX1VNem5DQ1NfSTJkNXNyQjc5bnI5dFFhVFFkMVc0cl9GT0F2QUh5cWk3U3J5ZzhKTDNrMUo2OHRjaUN1WWxGemlFOEtqU3NlOVpVUkFLSkdSOWtpbFJsRW0?oc=5\" target=\"_blank\">[STO NEWS] 금융위, "
+    },
+    {
+      "title": "증권사 토큰증권 제휴 잇따라…조각투자 발행은 급감",
+      "source": "자본시장뉴스",
+      "published_kst": "2026-12-13 11:30 KST",
+      "published_ts": 1797129000,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zdXVwaVlsV2I4b2FkX0pQbVdVdVVLS2hwQU1kaGpCZHRLR2NGbmtiZkZ3WG1xZHZVQWg0NEdwalNzZUFqRVJnVG1XLTI0d1J4ZXZaZHAybm9rTVdzYXRtMXpDMnJmTE0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zdXVwaVlsV2I4b2FkX0pQbVdVdVVLS2hwQU1kaGpCZHRLR2NGbmtiZkZ3WG1xZHZVQWg0NEdwalNzZUFqRVJnVG1XLTI0d1J4ZXZaZHAybm9rTVdzYXRtMXpDMnJmTE0?oc=5\" target=\"_blank\">증권사 토큰증권 제휴 잇따라…조각투자 발행은 급감<"
+    },
+    {
+      "title": "조각투자 넘어 ETF·채권까지… 금투업계, 토큰증권 선점 경쟁",
+      "source": "IT조선",
+      "published_kst": "2026-12-13 08:00 KST",
+      "published_ts": 1797116400,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xYjc0YWdvV0REVzR3ZDVFQXktS0FRRGhIblhtdkJmc29ISHNhUTBSdUp0djljaWhuRERfOUc0YjZRSElDbzFYc3ZoQWVyUnVhYjBRVnlsLWtfYkFVUmRraE4tRWFvZFQtZ1F1ZGtSaFNlSVNX0gF0QVVfeXFMTjFiNzRhZ29XRERXNHdkNUVBeS1LQVFEaEhuWG12QmZzb0hIc2FRMFJ1SnR2OWNpaG5ERF85RzRiNlFISUNvMVhzdmhBZXJSdWFiMFFWeWwta19iQVVSZGtoTi1FYW9kVC1nUXVka1JoU2VJU1c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4xYjc0YWdvV0REVzR3ZDVFQXktS0FRRGhIblhtdkJmc29ISHNhUTBSdUp0djljaWhuRERfOUc0YjZRSElDbzFYc3ZoQWVyUnVhYjBRVnlsLWtfYkFVUmRraE4tRWFvZFQtZ1F1ZGtSaFNlSVNX0gF0QVVfeXFMTjFiNzRhZ29XRERXNHdkNU"
+    },
+    {
+      "title": "핀테크·은행·증권사, 디지털자산기본법 제도화 앞두고 가상자산 사업 준비",
+      "source": "https://www.entv.kr/",
+      "published_kst": "2026-12-12 17:50 KST",
+      "published_ts": 1797065414,
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14b0VmZ0xwRUsyX0VPcElVckJZY1JSdDdtdHBKbjc3UFdVeFRnelU4bl95SXVXdGczdURNUm5zUlRuTGRGNjkwYmRleVhwXy1oeExHaG84UjVzeWJrWWF3b1pYVzY?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE14b0VmZ0xwRUsyX0VPcElVckJZY1JSdDdtdHBKbjc3UFdVeFRnelU4bl95SXVXdGczdURNUm5zUlRuTGRGNjkwYmRleVhwXy1oeExHaG84UjVzeWJrWWF3b1pYVzY?oc=5\" target=\"_blank\">핀테크·은행·증권사, 디지털자산기본법 제도화 앞두고 가상자"
+    },
+    {
+      "title": "“2028년 디지털자산기본법 시행 전 토큰화 인프라 갖춰야” [크립토360]",
+      "source": "헤럴드경제",
+      "published_kst": "2026-12-12 13:37 KST",
+      "published_ts": 1797050240,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nV3A2YWhvXzNfMmk5MFhQMjBrTU5xZ0NKRlE5S0U4Qjd1TlFOS1NiQzRTNFlfS3VGQ0JGZ19sempjS1ljVGdoZGlHekU0UWR3RGQzVE93?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nV3A2YWhvXzNfMmk5MFhQMjBrTU5xZ0NKRlE5S0U4Qjd1TlFOS1NiQzRTNFlfS3VGQ0JGZ19sempjS1ljVGdoZGlHekU0UWR3RGQzVE93?oc=5\" target=\"_blank\">“2028년 디지털자산기본법 시행 전 토큰화 인프라 갖춰야” [크립토360]</a>&nbsp"
+    },
+    {
+      "title": "시큐리타이즈, 핀스트리트·한화투자증권 협력...중동·아시아 토큰화 상품 판매 확대",
+      "source": "디지털투데이",
+      "published_kst": "2026-12-12 08:44 KST",
+      "published_ts": 1797032660,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlS1VyVmIwMmpVSzNUTVh1THlHRHByY3o2NVJYSmxkV3dKb3hYcVhlemtNREs1dVFMZVlTN3RFRWJvUGplTm0tSjdlejJCeEVaYllZY3p4Z2dFMDRnd2VmMGJCY3dNUk96NzhJazE0SjlGZGM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBlS1VyVmIwMmpVSzNUTVh1THlHRHByY3o2NVJYSmxkV3dKb3hYcVhlemtNREs1dVFMZVlTN3RFRWJvUGplTm0tSjdlejJCeEVaYllZY3p4Z2dFMDRnd2VmMGJCY3dNUk96NzhJazE0SjlGZGM?oc=5\" target=\"_blank\">시큐리타이즈, 핀스트리"
+    },
+    {
+      "title": "증권사 STO 상품 발굴·동맹 구축 속도···수익성 확보는 과제",
+      "source": "서울파이낸스",
+      "published_kst": "2026-12-12 07:00 KST",
+      "published_ts": 1797026400,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BM0FoNU5vT0trQUkwSnVZTDhEc3JhMGxER1dZWXV4aW5WNzJFRHFhRHdOR055WGNCNlJEcWRWWUZRMDZ4S09ZQzd2SXRvNHBiaHN6Xy14UGVYcDhhV0lhb3RESDFDa2pJNEE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9BM0FoNU5vT0trQUkwSnVZTDhEc3JhMGxER1dZWXV4aW5WNzJFRHFhRHdOR055WGNCNlJEcWRWWUZRMDZ4S09ZQzd2SXRvNHBiaHN6Xy14UGVYcDhhV0lhb3RESDFDa2pJNEE?oc=5\" target=\"_blank\">증권사 STO 상품 발굴·동맹 구축 속도··"
+    },
+    {
+      "title": "나스닥 vs 뉴욕증권거래소: 미국 주식 토큰화 시장의 두 가지 궁극적 경로",
+      "source": "PANews",
+      "published_kst": "2026-12-11 22:12 KST",
+      "published_ts": 1796994739,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aUFsVHl2V3dkMmhBRjAzQ3hVX2dKOUdDbWFkVGdHVXlyVjlVbHJIVEhiRlg0M2kxSTl4RzA1MzVhMFBxVzFZTXpieHJpOGJJZzJWUnkwa25tTUJaQUZ6X0FmemNPcnQweDJ6U0d1RlZILUxRZnRkUkEwTHNLRXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE95aUFsVHl2V3dkMmhBRjAzQ3hVX2dKOUdDbWFkVGdHVXlyVjlVbHJIVEhiRlg0M2kxSTl4RzA1MzVhMFBxVzFZTXpieHJpOGJJZzJWUnkwa25tTUJaQUZ6X0FmemNPcnQweDJ6U0d1RlZILUxRZnRkUkEwTHNLRXc?oc=5\" target=\"_bla"
+    },
+    {
+      "title": "한화투자증권-시큐리타이즈·핀스트리트, 토큰화 투자상품 위한 전략적 제휴...IHC 계열 기업들도 맞손 잡아",
+      "source": "시사캐스트",
+      "published_kst": "2026-12-11 21:08 KST",
+      "published_ts": 1796990885,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lbDJkZVJlWjV0OEg0QkZvMFkzYUppaWlZWmtHemRGSTRLUXJ3eV9tV3hkNGV1dEVVQ2cxd2tiWk85RUU1RDMwU05YZXh2TXlmN2xocGZBZ2Z1YVZPVDBCd2hIaDdJTEYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lbDJkZVJlWjV0OEg0QkZvMFkzYUppaWlZWmtHemRGSTRLUXJ3eV9tV3hkNGV1dEVVQ2cxd2tiWk85RUU1RDMwU05YZXh2TXlmN2xocGZBZ2Z1YVZPVDBCd2hIaDdJTEYw?oc=5\" target=\"_blank\">한화투자증권-시큐리타이즈·핀스트리트, 토큰화 투자"
+    },
+    {
+      "title": "토큰증권 제도화 이후 경쟁력 높이려면…\"글로벌 확장 대비해야\"",
+      "source": "한국금융신문",
+      "published_kst": "2026-12-11 18:31 KST",
+      "published_ts": 1796981511,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZHY1UFhlcFdBcThsdUlOblZGdUlwcVVyTUVBMHVhS3MtZ2t2dXN3LTB3RUd6dC1YblZURXAtSDFDYl9rTzNMSk1ETHhDZjVEQm1ha1RZSy1BNGdXRzhidG1KR1RMaXE0STV4M0RKREd4S1AwOXY5NFJTa1g?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZHY1UFhlcFdBcThsdUlOblZGdUlwcVVyTUVBMHVhS3MtZ2t2dXN3LTB3RUd6dC1YblZURXAtSDFDYl9rTzNMSk1ETHhDZjVEQm1ha1RZSy1BNGdXRzhidG1KR1RMaXE0STV4M0RKREd4S1AwOXY5NFJTa1g?oc=5\" target=\"_blank\">"
+    },
+    {
+      "title": "[현장] 토큰증권 2월 시행…“비용·위험 늘고 블록체인 강점은 제한”",
+      "source": "뉴시안",
+      "published_kst": "2026-12-11 17:17 KST",
+      "published_ts": 1796977040,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01TmxONjh6RVkybmQ1ZHNPU01BVmhEakdFN0JJbjduX1Q0Z1hYMTBzSjBIYmpVcXRmcnBLNWY2bngtRU93NW9SUnRTN1pOdmY5NUs4VzdfVEM5WHJzMndGTXBIY3p3cVdjcGl4UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE01TmxONjh6RVkybmQ1ZHNPU01BVmhEakdFN0JJbjduX1Q0Z1hYMTBzSjBIYmpVcXRmcnBLNWY2bngtRU93NW9SUnRTN1pOdmY5NUs4VzdfVEM5WHJzMndGTXBIY3p3cVdjcGl4UQ?oc=5\" target=\"_blank\">[현장] 토큰증권 2월 시행…“비용·위"
+    },
+    {
+      "title": "“시장 열려도 담을 상품 없다”…토큰증권, 시행 앞 보완 요구",
+      "source": "파이낸셜투데이",
+      "published_kst": "2026-12-11 17:00 KST",
+      "published_ts": 1796976031,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PdmN6QXdFa1ZIT0taSlFvZE5RVk5vLVJib2pjR3hQaGoyYmozQkR0a0lETTUwUGRiNktJZWFSOUxOZmo3S2tLUHJtV0M2ZXA3VTNHTVpWVEZKZTBwT0gzb3FMLVVlczV0QWfSAW5BVV95cUxPanN4eHdFNksydERibXM4bXo2LWZOUS1xSEo5RmtOSFVGQVJhd2xtT1pCRXRxc0oxOTJvaV9ialJwb1JwT3VWWnZrOEdPamQydzVLSG02S2EyLWw4aGR3TC1TMGVaN2FGajd3TzZ0Zw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5PdmN6QXdFa1ZIT0taSlFvZE5RVk5vLVJib2pjR3hQaGoyYmozQkR0a0lETTUwUGRiNktJZWFSOUxOZmo3S2tLUHJtV0M2ZXA3VTNHTVpWVEZKZTBwT0gzb3FMLVVlczV0QWfSAW5BVV95cUxPanN4eHdFNksydERibXM4bXo2LWZOUS1xSE"
+    },
+    {
+      "title": "[현장] 국회 토큰증권 활성화 후속 입법 채비, 금융위 \"내년 2월 바로 발행될 수 있게 작업\"",
+      "source": "비즈니스포스트",
+      "published_kst": "2026-12-11 16:32 KST",
+      "published_ts": 1796974369,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOS0ZzR01aZnRTS0FUbXJxc2paOHR6RDlZZ2ZMZGVLeHZwUkZjT2dYbEU0dzVCWHVxZ0I1cW00MHVnRTQ5Rm1EbnEyMXdZNlkwZVdoMnM2WUE5UVJyVVUzU3E4RjJrX3A5RHRfNTJ1bFNEWUk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBOS0ZzR01aZnRTS0FUbXJxc2paOHR6RDlZZ2ZMZGVLeHZwUkZjT2dYbEU0dzVCWHVxZ0I1cW00MHVnRTQ5Rm1EbnEyMXdZNlkwZVdoMnM2WUE5UVJyVVUzU3E4RjJrX3A5RHRfNTJ1bFNEWUk?oc=5\" target=\"_blank\">[현장] 국회 토큰증권"
+    },
+    {
+      "title": "토큰증권 발행사 파산하면 투자자 권리는…금융위 \"법무부 협의 필요\"",
+      "source": "지디넷코리아",
+      "published_kst": "2026-12-11 16:00 KST",
+      "published_ts": 1796972407,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWlQ5R3lZdzZjNERYMm5pNUpvUHNvNGFPQXhuNjM0SzFXZnppNUhXWDVYZFpfRk5BUW16b3FhOEdtM3NmMFdEZ3RGSFFWTWtGbm90RFFR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWlQ5R3lZdzZjNERYMm5pNUpvUHNvNGFPQXhuNjM0SzFXZnppNUhXWDVYZFpfRk5BUW16b3FhOEdtM3NmMFdEZ3RGSFFWTWtGbm90RFFR?oc=5\" target=\"_blank\">토큰증권 발행사 파산하면 투자자 권리는…금융위 \"법무부 협의 필요\"</a>&nbsp;&nbs"
+    },
+    {
+      "title": "금융위, 토큰증권 시행 즉시 발행 가능토록 준비",
+      "source": "디지털애셋",
+      "published_kst": "2026-12-11 15:50 KST",
+      "published_ts": 1796971800,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbDM4em10VDFYZzU5blV5bzI0Sm9mTVgwd2E3OF9oSXVZNERaYXRKSi0wWVZoU1FHbjlLNjhzYzBvcGtmWTAzVDl4RW4yTnJ5MkltRXlsUWZJUEZScXlKUlNIWE1hOTBqbXF5RmlOd3FRdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1YbDM4em10VDFYZzU5blV5bzI0Sm9mTVgwd2E3OF9oSXVZNERaYXRKSi0wWVZoU1FHbjlLNjhzYzBvcGtmWTAzVDl4RW4yTnJ5MkltRXlsUWZJUEZScXlKUlNIWE1hOTBqbXF5RmlOd3FRdw?oc=5\" target=\"_blank\">금융위, 토큰증권 시행 "
+    },
+    {
+      "title": "한투증권도 '펄스' 분산원장 쓴다…토큰화 앞두고 증권가 합종연횡",
+      "source": "연합인포맥스",
+      "published_kst": "2026-12-11 14:44 KST",
+      "published_ts": 1796967842,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVnJkeEdfamtDUi1KT19SRnRzRDkycUZsVXIxaVQ2ZVNpMGIyODVPc2pzNmNlcUFwQjBfVWkyaWhoYjY1Y2p2dVo3S2Izb25lUGYzbDhkSXBjbXl1LWlRQndQdU80dy1NVFVyTFFMbUs?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVnJkeEdfamtDUi1KT19SRnRzRDkycUZsVXIxaVQ2ZVNpMGIyODVPc2pzNmNlcUFwQjBfVWkyaWhoYjY1Y2p2dVo3S2Izb25lUGYzbDhkSXBjbXl1LWlRQndQdU80dy1NVFVyTFFMbUs?oc=5\" target=\"_blank\">한투증권도 '펄스' 분산원장 "
+    },
+    {
+      "title": "“美선 증권사도 비트코인 취급”...韓은 규제에 ‘요원’",
+      "source": "매일경제 마켓",
+      "published_kst": "2026-12-11 14:41 KST",
+      "published_ts": 1796967661,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSS15SXh0WWdQOEdmWlVDdDBiZ0ZYMmtXT0JYX0EtZXRCNXpVbWJxWk1wSE0zZTBCQW11VFpkWXd1czZxTkRRdG9JTUNkR3hfeWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSS15SXh0WWdQOEdmWlVDdDBiZ0ZYMmtXT0JYX0EtZXRCNXpVbWJxWk1wSE0zZTBCQW11VFpkWXd1czZxTkRRdG9JTUNkR3hfeWc?oc=5\" target=\"_blank\">“美선 증권사도 비트코인 취급”...韓은 규제에 ‘요원’</a>&nbsp;&nbsp;<font col"
+    },
+    {
+      "title": "한국투자증권, 디지털 금융생활 교육…스마트폰 주식 거래부터 금융사기 예방까지",
+      "source": "이코노미사이언스",
+      "published_kst": "2026-12-11 12:15 KST",
+      "published_ts": 1796958914,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SUGJjRFhrX0phbzJpMmU4enNJbnlpVkZWRm1fVE9LRW9NaGV5dDBncHIxMHN4WFNnV0FVNTV3NzJScE5OcEMzNXIzMXMzcU5GZmtEc0h2N1dlVzlUTkV2ZC1NcVk0YWRQOFFScXdVYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1SUGJjRFhrX0phbzJpMmU4enNJbnlpVkZWRm1fVE9LRW9NaGV5dDBncHIxMHN4WFNnV0FVNTV3NzJScE5OcEMzNXIzMXMzcU5GZmtEc0h2N1dlVzlUTkV2ZC1NcVk0YWRQOFFScXdVYw?oc=5\" target=\"_blank\">한국투자증권, 디지털 금융생활 "
+    },
+    {
+      "title": "“토큰증권 열리는데 담을 상품 없다”…오늘 與 대책 토론회",
+      "source": "이데일리",
+      "published_kst": "2026-12-11 10:16 KST",
+      "published_ts": 1796951778,
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3dhci1kaW9wMDdlR1Nickp0UV9sZUxVQ2dyZ3M3OGRZeGxkSk5PdTVsSzY1eFFCeEZxTWFYbEtUaVBUcHZYRmUtUXJNa3hoZ0JuV1dMNG1OSmhiZDd0bWFOVGhfVzlldW0wM2p0S21SRExIdlJWN3pGendPNzlSSQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3dhci1kaW9wMDdlR1Nickp0UV9sZUxVQ2dyZ3M3OGRZeGxkSk5PdTVsSzY1eFFCeEZxTWFYbEtUaVBUcHZYRmUtUXJNa3hoZ0JuV1dMNG1OSmhiZDd0bWFOVGhfVzlldW0wM2p0S21SRExIdlJWN3pGendPNzlSSQ?oc=5\" target=\"_"
+    },
+    {
+      "title": "나스닥, 토큰화 주식 거래 시장 연다…내년 2분기 플랫폼 출범 목표",
+      "source": "지디넷코리아",
+      "published_kst": "2026-12-11 09:25 KST",
+      "published_ts": 1796948748,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZG5VOFdMRnNIOU81b2RzLVp4YWNWbk1Dc2JaVmcwc0FkdWl4SlJaWmFhOUpyUUduN1ZpSDh4aUxuSEVQdWZRUWp0czRscjdIOXcyOVNR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZG5VOFdMRnNIOU81b2RzLVp4YWNWbk1Dc2JaVmcwc0FkdWl4SlJaWmFhOUpyUUduN1ZpSDh4aUxuSEVQdWZRUWp0czRscjdIOXcyOVNR?oc=5\" target=\"_blank\">나스닥, 토큰화 주식 거래 시장 연다…내년 2분기 플랫폼 출범 목표</a>&nbsp;&nbs"
+    },
+    {
+      "title": "이재근號 KB금융, 은행·손보는 세대교체…증권은 ‘원톱’",
+      "source": "디지털데일리",
+      "published_kst": "2026-12-11 09:00 KST",
+      "published_ts": 1796947200,
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3YzR0enFzcmJCNWUta3RsM2lDeURxUnZWM2xDOGllQ2pzNmlCOEJ6ak1ZNVRYbk56UVRfTEpvSnhkbmlWSVE5T3lHMGUxakJWcjJETTQxMW9lRXhFRXJJUUhwMjA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3YzR0enFzcmJCNWUta3RsM2lDeURxUnZWM2xDOGllQ2pzNmlCOEJ6ak1ZNVRYbk56UVRfTEpvSnhkbmlWSVE5T3lHMGUxakJWcjJETTQxMW9lRXhFRXJJUUhwMjA?oc=5\" target=\"_blank\">이재근號 KB금융, 은행·손보는 세대교체…증권은 ‘원톱’<"
+    },
+    {
+      "title": "나스닥, 2027년 주식 토큰화 시장 연다…뉴욕증시 주식도 코인처럼 거래",
+      "source": "디지털투데이",
+      "published_kst": "2026-12-11 08:56 KST",
+      "published_ts": 1796946991,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTWm9ZNmZONXM2dV9lcmhpWDFnQUdrRzF1WDgtTHQ1MnVvNDFIVV9wTGp5NjJpSmRPcDhOOFM2X3VaeEJBWU1sU1BFRlUyc21MWWtWQzk3aFVHcXd1SkdpQV9DVlZIUnY4cjZPYnNsMUotN00?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBTWm9ZNmZONXM2dV9lcmhpWDFnQUdrRzF1WDgtTHQ1MnVvNDFIVV9wTGp5NjJpSmRPcDhOOFM2X3VaeEJBWU1sU1BFRlUyc21MWWtWQzk3aFVHcXd1SkdpQV9DVlZIUnY4cjZPYnNsMUotN00?oc=5\" target=\"_blank\">나스닥, 2027년 주"
+    },
+    {
+      "title": "[분석] 美 증권거래소 23시간 거래 개시...\"디지털자산 플랫폼 대응 전략\"",
+      "source": "알파경제",
+      "published_kst": "2026-12-11 06:30 KST",
+      "published_ts": 1796938200,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BS2RiWDJOTzF4Rl92c1hRXzJyNjlwRnBlZDNsSjVUWTcyaUNBYlhxNG5hMWgxMTBheEh5bmlwbS1DTC1Wc1VnUFFBNFBHdW9rbmhqLThaMko3V3ZxVGxXbldEaFBvb29GT1VKdC1n?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5BS2RiWDJOTzF4Rl92c1hRXzJyNjlwRnBlZDNsSjVUWTcyaUNBYlhxNG5hMWgxMTBheEh5bmlwbS1DTC1Wc1VnUFFBNFBHdW9rbmhqLThaMko3V3ZxVGxXbldEaFBvb29GT1VKdC1n?oc=5\" target=\"_blank\">[분석] 美 증권거래소 23시간 거"
+    },
+    {
+      "title": "뉴욕증권거래소, 블록체인 주식시장 구축에 한 걸음 더…나스닥과 경쟁 가열",
+      "source": "CoinDesk",
+      "published_kst": "2026-12-11 00:20 KST",
+      "published_ts": 1796916032,
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1hXUGRHVldJT3F3MjZIS1RLdWhkQkRjc29ZaHZ0NEpvbWUyQm0xNEY1b19uOFFkQ0xmNkJwdzRRUzVYekZwdk15WExldW0wWTFtcXB1RXphZV9NMk85YVAzTzNCS3JoTFJNeHV0SXpXS2xkN2VTNkFObWxYeUZwUE5VbzVnYkhqTVVBRy16QVZ3dEU1RVdUUnhTT1pKZXVHZllpaHVYOEZFR2c3MW9YSF9FNEZpSnVHU1l6a0xIVEV5bC1Uek9R?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1hXUGRHVldJT3F3MjZIS1RLdWhkQkRjc29ZaHZ0NEpvbWUyQm0xNEY1b19uOFFkQ0xmNkJwdzRRUzVYekZwdk15WExldW0wWTFtcXB1RXphZV9NMk85YVAzTzNCS3JoTFJNeHV0SXpXS2xkN2VTNkFObWxYeUZwUE5VbzVnYkhqTVVBRy"
+    },
+    {
+      "title": "월가 디지털 거래 경쟁 속…나스닥, 2027년 2분기 토큰화 주식시장 출범",
+      "source": "CoinDesk",
+      "published_kst": "2026-12-10 22:55 KST",
+      "published_ts": 1796910911,
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTnZZbUpVTkN2VTNuOVFldG1GNzFQSWZzR0NGYlNHVFNvTUhDVGItbTNTRjl5UFpkUG0xZnBSM25Femhla1ZRVDNPbXdNNG42NE41aGVnaDlScTZOeWNqd0ltTjNyX3JwMjlVMnBVTlJTLXhBeW9ZWTJDT0hReG9RZnFYTk8yemh4SzFOVTNudkdFdUhFamQ1UG5wUUNDNEo0NDNueTFObXRwVnVrb2dTT29hOGJQeWVQOTR2dHQ1Z0ZhNVIxdmJsTmFqdmE4ZkVHU04ydmpR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTnZZbUpVTkN2VTNuOVFldG1GNzFQSWZzR0NGYlNHVFNvTUhDVGItbTNTRjl5UFpkUG0xZnBSM25Femhla1ZRVDNPbXdNNG42NE41aGVnaDlScTZOeWNqd0ltTjNyX3JwMjlVMnBVTlJTLXhBeW9ZWTJDT0hReG9RZnFYTk8yemh4SzFOVT"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자 상품 출시 추진",
+      "source": "이코노미스트",
+      "published_kst": "2026-12-10 17:10 KST",
+      "published_ts": 1796890200,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80VlZ0dlJ1V3lOMUM5ZzhMeXZPOTR3b2Q4RGlkM0dFV0ZNQUpXRWlobXJsSGhZb05SeEpzZ0RiMEZnOEtKZFdtRlU0TDZUWlN5dXMteTk0Qk84QXZiY2c3MEF3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE80VlZ0dlJ1V3lOMUM5ZzhMeXZPOTR3b2Q4RGlkM0dFV0ZNQUpXRWlobXJsSGhZb05SeEpzZ0RiMEZnOEtKZFdtRlU0TDZUWlN5dXMteTk0Qk84QXZiY2c3MEF3?oc=5\" target=\"_blank\">한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자 상품 출시 "
+    },
+    {
+      "title": "한화투자증권, UAE 디지털자산 시장 공략… 글로벌 토큰증권 협력망 구축",
+      "source": "Korea IT Times",
+      "published_kst": "2026-12-10 15:24 KST",
+      "published_ts": 1796883880,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Z1pmLXRrQjR3ZFJ3OVAwU1lNQzhSQUVzVV9fOEVuZW9YNHpSVlh4OHNod29TWXplbVhTR204YzNlTUw3SzRLV0FrT1dxbVVWelZCOGlzNmthdGxBSmhlOXVkQTBvZG5aM3o5ZWMzOWo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Z1pmLXRrQjR3ZFJ3OVAwU1lNQzhSQUVzVV9fOEVuZW9YNHpSVlh4OHNod29TWXplbVhTR204YzNlTUw3SzRLV0FrT1dxbVVWelZCOGlzNmthdGxBSmhlOXVkQTBvZG5aM3o5ZWMzOWo?oc=5\" target=\"_blank\">한화투자증권, UAE 디지털자"
+    },
+    {
+      "title": "[토큰증권 개막②] 펀드 토큰화, 국내 '기관 효율화'…해외 '채널 확장'",
+      "source": "인사이트코리아",
+      "published_kst": "2026-12-10 15:23 KST",
+      "published_ts": 1796883827,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZmRpQ0V4bklKU0tjQTdzV3VFSkRNYnRKUkdnYkZtblBRRVY3UzVYTkJYYjRxWnJ0VldUcmhRY0c5RHZNRUZUdFdMTGNiVmdGZHpITUg1aTNaRE1LeUsyVVZqTmVkTFZVNGVqWFp2aEpUb1nSAXdBVV95cUxPcDU2djF6aml2LUozc1VjM19GM3Y2TzNHQTN0eERqT1VCalhuR05kVHhCLWNqcG9DcWtDdDNWTjFrVTZhOE43ZDNEd2MzdHdfTFJ4YUdVYlE5ZDRWd09rSHhkY2xpTVN0WllJcm9iZGQtcVhQbU1EVQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZmRpQ0V4bklKU0tjQTdzV3VFSkRNYnRKUkdnYkZtblBRRVY3UzVYTkJYYjRxWnJ0VldUcmhRY0c5RHZNRUZUdFdMTGNiVmdGZHpITUg1aTNaRE1LeUsyVVZqTmVkTFZVNGVqWFp2aEpUb1nSAXdBVV95cUxPcDU2djF6aml2LUozc1VjM1"
+    },
+    {
+      "title": "두 달 앞으로 다가온 STO 시대…상품 가뭄에 반쪽짜리 시장 우려",
+      "source": "아주경제",
+      "published_kst": "2026-12-10 15:19 KST",
+      "published_ts": 1796883581,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSEp4UEhCNmtPWGVvV01yRFpkZDFyWG1IMFhhU1lDUVQtZENjWVphLUFMOTdWNzh6eWJXbUlzMktWZUhNRlBuUFJmNHcycmR2dWV3cVUycFI5QdIBWEFVX3lxTE1GeDRiNWR0MlZ0eHNZaGg4a0hXdW5USmVnMGhUbS1SaWxENHBzNzcweEJTQk1MeEtoZkFjb05wbFBsem0yYmU0WU9zbVpJSnVEQjVOMWxDUkQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSEp4UEhCNmtPWGVvV01yRFpkZDFyWG1IMFhhU1lDUVQtZENjWVphLUFMOTdWNzh6eWJXbUlzMktWZUhNRlBuUFJmNHcycmR2dWV3cVUycFI5QdIBWEFVX3lxTE1GeDRiNWR0MlZ0eHNZaGg4a0hXdW5USmVnMGhUbS1SaWxENHBzNzcweE"
+    },
+    {
+      "title": "한화투자증권, 아부다비서 토큰화 투자상품 3자 협약",
+      "source": "파이낸셜뉴스",
+      "published_kst": "2026-12-10 15:17 KST",
+      "published_ts": 1796883422,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OUJfYlJVZ3JTVE9VbHBaUWVGb0wwcjFvUHlMLTd2S1BFV1Z1TWN0LTh4T1VhbHJPbkF2ZjdNTWE4Y1loS3Y2UVVmOVF0VzRqb182ZTE0Q0xBUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OUJfYlJVZ3JTVE9VbHBaUWVGb0wwcjFvUHlMLTd2S1BFV1Z1TWN0LTh4T1VhbHJPbkF2ZjdNTWE4Y1loS3Y2UVVmOVF0VzRqb182ZTE0Q0xBUQ?oc=5\" target=\"_blank\">한화투자증권, 아부다비서 토큰화 투자상품 3자 협약</a>&nbsp;&nbsp;<"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 맞손…토큰화 투자상품 출시 추진",
+      "source": "더팩트",
+      "published_kst": "2026-12-10 15:02 KST",
+      "published_ts": 1796882561,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zbnQ3czB0dHREakxraFg3b3pYSXRkazZxNWRBNDJTcE1VNkRZSC1oWll4d01TOHZIV1FiTzZaUVUzOHBjd1k3dlhYYVRBUzBiV2ZITUFfUXZyZ9IBVEFVX3lxTFBPYmVBWTlHNkJUYzZPTE56Q04xdDlmOUNBb2RrUmFxUkpRSkVsYzdMcmkxRTJidkltOFl6ZXhpYkdqbGJFOFFXQTdDUWljVE40N0tyMg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zbnQ3czB0dHREakxraFg3b3pYSXRkazZxNWRBNDJTcE1VNkRZSC1oWll4d01TOHZIV1FiTzZaUVUzOHBjd1k3dlhYYVRBUzBiV2ZITUFfUXZyZ9IBVEFVX3lxTFBPYmVBWTlHNkJUYzZPTE56Q04xdDlmOUNBb2RrUmFxUkpRSkVsYzdMcm"
+    },
+    {
+      "title": "한투, 2월 토큰증권 시장 선점 나선다, 사모채부터 탄소배출권까지",
+      "source": "비온미디어",
+      "published_kst": "2026-12-10 15:00 KST",
+      "published_ts": 1796882405,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CcHF3a013cUhVSl9RY3JGWDMyWUdSbVV1Ujc3c3ZwX0xQN3I4YUZ0YkI0N2VhOVkzdW1DOEQxNG4xV0lIQ25Ndzd5dUl2LUZoaFZCQmQ2LTdRRW1xTHJOSW9fT3lSMlnSAWtBVV95cUxQY01pamgxN053NXVXQm1aeFVXeDZna1FMODBiR2pLMFlSY2tRTkE5czU2MWdENVl0TV9LYXFTS0didmVXdWx6NDROcy14UWVSMWFSUmFoSFNIYjEtTXlYU3RMamRJVjZyN0pySQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CcHF3a013cUhVSl9RY3JGWDMyWUdSbVV1Ujc3c3ZwX0xQN3I4YUZ0YkI0N2VhOVkzdW1DOEQxNG4xV0lIQ25Ndzd5dUl2LUZoaFZCQmQ2LTdRRW1xTHJOSW9fT3lSMlnSAWtBVV95cUxQY01pamgxN053NXVXQm1aeFVXeDZna1FMODBiR2"
+    },
+    {
+      "title": "영국, 토큰증권 실거래 앞당긴다, 2032년까지 샌드박스 연장",
+      "source": "비온미디어",
+      "published_kst": "2026-12-10 14:42 KST",
+      "published_ts": 1796881368,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92SWdMUl9MX1VvS2M5UEpvdnh0R3laQlNwRmY3SHdBZ2lHdGxNc2NOR0NMdkpleGZvbUIzU0MxMkJwUEpReDFUcFFiaUY0NWU0OXhjMWdDVk9sV1J4UHQ1NjVSYnE0dmfSAWtBVV95cUxOcU0yRGk1TUN6dTJuQnM0SjRHd2FSVEZpM0pDUG5jemFpX2RUaHBqcVpqalZUQWZMYVhNakZzTmRiQzNMbHUyOGhTLTJVZnIweHdOUlhsUDRtR0QxczFwa2tEUzFxNEZQMmY2MA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92SWdMUl9MX1VvS2M5UEpvdnh0R3laQlNwRmY3SHdBZ2lHdGxNc2NOR0NMdkpleGZvbUIzU0MxMkJwUEpReDFUcFFiaUY0NWU0OXhjMWdDVk9sV1J4UHQ1NjVSYnE0dmfSAWtBVV95cUxOcU0yRGk1TUN6dTJuQnM0SjRHd2FSVEZpM0pDUG"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 맞손…토큰화 투자상품 출시 추진",
+      "source": "뉴시스",
+      "published_kst": "2026-12-10 14:42 KST",
+      "published_ts": 1796881349,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aYzF0Ylg2RjNQYUZZd2kzem1sUXBwX2hTOEdXeW1VNmg3eFlxeW02QnlQRGwyRmp3Mnh2bFkxb1BSa1U0bnY2eHB4bFlfTmZZeExKOEZlRzA4cERHYUFRZNIBeEFVX3lxTE9xNlVsWG90OG9YM3Z0YUxNUTJTREZzSWM3cjMwQy1IbHhjNkhsM1ZMLVJSWlpTc2NkMEpzem1YZWtUNHdJTFc3NTZDTGlOeDAteXZfRTdXdkxzSlRUblR4SWU2aXE3ZkZYLWxva05RWFZkeHpudlcyUw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aYzF0Ylg2RjNQYUZZd2kzem1sUXBwX2hTOEdXeW1VNmg3eFlxeW02QnlQRGwyRmp3Mnh2bFkxb1BSa1U0bnY2eHB4bFlfTmZZeExKOEZlRzA4cERHYUFRZNIBeEFVX3lxTE9xNlVsWG90OG9YM3Z0YUxNUTJTREZzSWM3cjMwQy1IbHhjNk"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자상품 출시 협약",
+      "source": "퍼블릭뉴스통신",
+      "published_kst": "2026-12-10 14:12 KST",
+      "published_ts": 1796879553,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QQU5uM1BnR0QwUkVlX3IyZXU0c0txLVdzUThQNGphakhrR1R5NWVsRUdOV090QVNlTEIxQmx0MFhqb1Z5QzloVi1uSUpIT1pHbXJuVTZHMFhOQlh0eW9hVWY3ZkNCOUhGdDMw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5QQU5uM1BnR0QwUkVlX3IyZXU0c0txLVdzUThQNGphakhrR1R5NWVsRUdOV090QVNlTEIxQmx0MFhqb1Z5QzloVi1uSUpIT1pHbXJuVTZHMFhOQlh0eW9hVWY3ZkNCOUhGdDMw?oc=5\" target=\"_blank\">한화투자증권, 시큐리타이즈·핀스트리트와 토"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자상품 출시 협약",
+      "source": "이투데이",
+      "published_kst": "2026-12-10 14:10 KST",
+      "published_ts": 1796879400,
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHYXFZUGFFdjhqMFRjcHB4QmxCNVVwclNKdFUxSmFNQXJpaF9neXRmUTJUX3N2MVphWE50Z1I2NkRieFpZdGdpVUNSQ29HRlpXYkc0Nw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHYXFZUGFFdjhqMFRjcHB4QmxCNVVwclNKdFUxSmFNQXJpaF9neXRmUTJUX3N2MVphWE50Z1I2NkRieFpZdGdpVUNSQ29HRlpXYkc0Nw?oc=5\" target=\"_blank\">한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 투자상품 출시 협약</a>&nbsp;&nbsp;<"
+    },
+    {
+      "title": "KB증권, 강진두 단독대표 체제로 전환…이홍구 연임 불발",
+      "source": "디지털데일리",
+      "published_kst": "2026-12-10 13:14 KST",
+      "published_ts": 1796876095,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92aUNnNjZnYWV2SzJoaUR1NEQ3STU0Q1lGM3BjSllCaDdtY1RTWUllU081T05vQ0RYUm9TQVloZWVWZlRRUWl6WVd4M1ZieDBkXzVZNklPeUVGc25xRWhCSXNn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE92aUNnNjZnYWV2SzJoaUR1NEQ3STU0Q1lGM3BjSllCaDdtY1RTWUllU081T05vQ0RYUm9TQVloZWVWZlRRUWl6WVd4M1ZieDBkXzVZNklPeUVGc25xRWhCSXNn?oc=5\" target=\"_blank\">KB증권, 강진두 단독대표 체제로 전환…이홍구 연임 불발</a>"
+    },
+    {
+      "title": "한화투자증권, 토큰화 투자상품 출시 위한 3자 협약 체결",
+      "source": "CNB뉴스",
+      "published_kst": "2026-12-10 12:57 KST",
+      "published_ts": 1796875067,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxT2UweE1fSHEyQ2lTdktGRTN5WjQ3YXMyYTdLQm0wbjlMVy1ZWFlyRndxUlQ4N281dU5FdldfdHdtalFhQmtsZnRhWC0xaGgxdnVpZ0pLN09pWVNJTVd4cXhWZjdGRkE1NnNF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBxT2UweE1fSHEyQ2lTdktGRTN5WjQ3YXMyYTdLQm0wbjlMVy1ZWFlyRndxUlQ4N281dU5FdldfdHdtalFhQmtsZnRhWC0xaGgxdnVpZ0pLN09pWVNJTVd4cXhWZjdGRkE1NnNF?oc=5\" target=\"_blank\">한화투자증권, 토큰화 투자상품 출시 위한 "
+    },
+    {
+      "title": "한국 토큰증권 시장 경쟁력 해법은 제도·인프라 고도화…글로벌 도약 길 찾는다:동아경제신문 & daenews.co.kr",
+      "source": "동아경제",
+      "published_kst": "2026-12-10 11:59 KST",
+      "published_ts": 1796871540,
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OdlhwSXhab0JwbnJ2Q3FybXQtdWhoMGxZMzg5YlRES19NbUFtdzV5ZFdoU0cwTlV2VUpDZks3VEVfY1FZMUHSAWJBVV95cUxQQndfczF0by1SeGRKRk91dWxpbEowTnVCVzZvbktoc1J1SHJHSnlNZjBKVTZlc196SlFkdTFoZjl5M182eWRlS3Y5SFJQMlpZZ1hhdFZLMGZvU1RGajJvS2NlUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OdlhwSXhab0JwbnJ2Q3FybXQtdWhoMGxZMzg5YlRES19NbUFtdzV5ZFdoU0cwTlV2VUpDZks3VEVfY1FZMUHSAWJBVV95cUxQQndfczF0by1SeGRKRk91dWxpbEowTnVCVzZvbktoc1J1SHJHSnlNZjBKVTZlc196SlFkdTFoZjl5M182eW"
+    },
+    {
+      "title": "안랩, 스테이블코인·토큰증권 겨냥…양자 보안 기술 고도화",
+      "source": "한스경제",
+      "published_kst": "2026-12-10 11:20 KST",
+      "published_ts": 1796869200,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtMnU3N1AyMzM2cEZOYl9ZWU4yM0hOdjVYa1c0Q3NhLVRDVEV5bi1lbGZhaklMLUhFckowOUloZVFkOFdsV2FTaGVoLTJEUXhWVnBvNEdMTVBOUDBvMzRTQ1I1TVVULTFQTHYw0gFvQVVfeXFMUGVhMk9ZZHJPZFlMR3V5ZV9rZDgxX1BEcm5WMzlEQ1h0djExZkh0ZTlIUlVHMV9oc0ZGSnRiWXI0MmxfTXZHMU5QeFBGendBYmVBZktFRzVNV2t4TTVZWGRabzd2eE13SGZJRXljQ29j?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBtMnU3N1AyMzM2cEZOYl9ZWU4yM0hOdjVYa1c0Q3NhLVRDVEV5bi1lbGZhaklMLUhFckowOUloZVFkOFdsV2FTaGVoLTJEUXhWVnBvNEdMTVBOUDBvMzRTQ1I1TVVULTFQTHYw0gFvQVVfeXFMUGVhMk9ZZHJPZFlMR3V5ZV9rZDgxX1BEcm"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 맞손…토큰화 투자상품 출시 추진",
+      "source": "인포스탁데일리",
+      "published_kst": "2026-12-10 10:53 KST",
+      "published_ts": 1796867612,
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80Qzgzclp5cm5lWHlBQVZ3cWtsOVRWM1JkODJDS0lIa3kySjBseFhmRzRZM1pwVTlJbXZNVXJreGdmYzU0VExlTjN3RmpGZ2xCUG9sOWtBNkNKQ0J4bGUxS3pHMzN0d1hqSUFNT19JWXUwNjJTRFE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE80Qzgzclp5cm5lWHlBQVZ3cWtsOVRWM1JkODJDS0lIa3kySjBseFhmRzRZM1pwVTlJbXZNVXJreGdmYzU0VExlTjN3RmpGZ2xCUG9sOWtBNkNKQ0J4bGUxS3pHMzN0d1hqSUFNT19JWXUwNjJTRFE?oc=5\" target=\"_blank\">한화투자증권, "
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 UAE 토큰화 투자상품 출시 추진",
+      "source": "팝콘뉴스",
+      "published_kst": "2026-12-10 10:53 KST",
+      "published_ts": 1796867586,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZUZyZ1ZDLU81TC1EZm1hZUtDbGpYbE9oWE1FMVdtY05FR3ROWUJwTnBVeERiT3doYlZqb0hkX2tDUUM2YVBfZTZ5SUZqVlk5MDlmeENMRlU1MFprc1h0c0RiZ05QUlgwWklXaFRETdIBckFVX3lxTE9XeXFiUDdPWkVtUXdSc2lRbDFQN2dxdEdycGdxMHA4dGFFMzdEVHk5RU5ZaWJvRkpNdXFBX0c0Q0UtWXJPakc0UFhZbUZyRUt6WG1YSHNmbWVXVG5FYzVFLWVQZUVsTkV3Vzl4ZGV6eVRWQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZUZyZ1ZDLU81TC1EZm1hZUtDbGpYbE9oWE1FMVdtY05FR3ROWUJwTnBVeERiT3doYlZqb0hkX2tDUUM2YVBfZTZ5SUZqVlk5MDlmeENMRlU1MFprc1h0c0RiZ05QUlgwWklXaFRETdIBckFVX3lxTE9XeXFiUDdPWkVtUXdSc2lRbDFQN2"
+    },
+    {
+      "title": "한화투자증권과 외부 전문기업의 맞손...'토큰화 사업' 박차",
+      "source": "파이낸셜포스트",
+      "published_kst": "2026-12-10 10:46 KST",
+      "published_ts": 1796867180,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nY1p6Q1p5SE54eG1EaW8wT0hKaTBLbVNBWGtUYVNqbDhQTlRpOC11ZVU2THRRN1VkVmdHQmxnc2luMWxkSS1fNGN1ZlR1a2d5WWpUOHFOeDI0ZHkyQURubkxscElJV0VneC1BTktQU0RzVXlZ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1nY1p6Q1p5SE54eG1EaW8wT0hKaTBLbVNBWGtUYVNqbDhQTlRpOC11ZVU2THRRN1VkVmdHQmxnc2luMWxkSS1fNGN1ZlR1a2d5WWpUOHFOeDI0ZHkyQURubkxscElJV0VneC1BTktQU0RzVXlZ?oc=5\" target=\"_blank\">한화투자증권과 외부 "
+    },
+    {
+      "title": "한화證, 시큐리타이즈·핀스트리트와 맞손…토큰화 상품 발굴",
+      "source": "서울경제",
+      "published_kst": "2026-12-10 10:45 KST",
+      "published_ts": 1796867143,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aS1OUURwUk4tN3RPQ2laM29WY0FHQl8yRklnTnFkNlBlT2M1ZHROX3A2UVp0V1F3YndtQnF3OGhhMjZaZnNycWFwdVhBcGQ1QWfSAVNBVV95cUxOcmoxdk9ELThqeHBsN2x6ZnhMUFBvbHdMbWpnSzZCRmozUWNvQ3NoUFNYS3FzMG9vRHllQ0JUaVJ0NGtNRWloLXdsV1hiWXJaQVdMaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aS1OUURwUk4tN3RPQ2laM29WY0FHQl8yRklnTnFkNlBlT2M1ZHROX3A2UVp0V1F3YndtQnF3OGhhMjZaZnNycWFwdVhBcGQ1QWfSAVNBVV95cUxOcmoxdk9ELThqeHBsN2x6ZnhMUFBvbHdMbWpnSzZCRmozUWNvQ3NoUFNYS3FzMG9vRH"
+    },
+    {
+      "title": "한화투자증권, UAE서 토큰화 투자상품 출시 추진",
+      "source": "브릿지경제",
+      "published_kst": "2026-12-10 10:34 KST",
+      "published_ts": 1796866440,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kSmhBUEZOSWpwYm9VZ2c3MmMxN2dHdGFXelQ5bVM4ZmE5NktYZDhzS0dpa2FMd3g5dUE1R3ExMDBTc25QSUtnMS02cGg5RUZHdkNKVWRRejFpdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kSmhBUEZOSWpwYm9VZ2c3MmMxN2dHdGFXelQ5bVM4ZmE5NktYZDhzS0dpa2FMd3g5dUE1R3ExMDBTc25QSUtnMS02cGg5RUZHdkNKVWRRejFpdw?oc=5\" target=\"_blank\">한화투자증권, UAE서 토큰화 투자상품 출시 추진</a>&nbsp;&nbsp;<f"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 상품 출시 위한 MOU 체결",
+      "source": "뉴스핌",
+      "published_kst": "2026-12-10 10:21 KST",
+      "published_ts": 1796865660,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9McDd6Tm50M3JHVzczRmVxdVc3aWd6QnhhNzhEOW0xQTRHWm9hMUx2OEJlT1dvZ19sMjYyNmdUdTZNN05WNzdpZTdZcDZXVDQ4SHR0Q0hFcU45OEw3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9McDd6Tm50M3JHVzczRmVxdVc3aWd6QnhhNzhEOW0xQTRHWm9hMUx2OEJlT1dvZ19sMjYyNmdUdTZNN05WNzdpZTdZcDZXVDQ4SHR0Q0hFcU45OEw3?oc=5\" target=\"_blank\">한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 상품 출시 위한 MOU 체결</"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 상품 출시 추진",
+      "source": "뉴스1",
+      "published_kst": "2026-12-10 10:20 KST",
+      "published_ts": 1796865624,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1STERMc0Y2c1ZxVXk4eDRwcGdLWWlKVVNHa0xYaUhoT0NOTjB5RmNKQ1NZWUFiRXYycTFrRVRfMkF6MGJoNVRfdHk4dk85OTdsVlNxUGxhOGR5NUR5cWVZ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1STERMc0Y2c1ZxVXk4eDRwcGdLWWlKVVNHa0xYaUhoT0NOTjB5RmNKQ1NZWUFiRXYycTFrRVRfMkF6MGJoNVRfdHk4dk85OTdsVlNxUGxhOGR5NUR5cWVZ?oc=5\" target=\"_blank\">한화투자증권, 시큐리타이즈·핀스트리트와 토큰화 상품 출시 추진</a>&"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 맞손…토큰화 투자상품 출시 추진",
+      "source": "인사이트코리아",
+      "published_kst": "2026-12-10 10:04 KST",
+      "published_ts": 1796864650,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nTlhlNDNUd0hsbVFJV0UyV19mMW9vUGVsUGY3QXA1RFg0ZHRuamxHb2ZCVTA0WWFhSEpVbDFIVWdObTZ2a1RxaHVNU0owVEJiV1RnaExCZkJMLTI4ckVyUVBueEhIUVBrSlpGdy1FTmdfTk3SAXdBVV95cUxOcmNNYmRSelJUTGFub0pqb2RCaFZ3Y21YaWFwdzZqY1JDS0FvUUZhUE13SGVncVpFdHYyNm5NMmRtTEs3bzNCWk1JT28zTGlWMDcxekx1eWZmTWNmbkFZS1FGMzZvSDBoaHhZYWg0QUJYWXg1TmY4UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5nTlhlNDNUd0hsbVFJV0UyV19mMW9vUGVsUGY3QXA1RFg0ZHRuamxHb2ZCVTA0WWFhSEpVbDFIVWdObTZ2a1RxaHVNU0owVEJiV1RnaExCZkJMLTI4ckVyUVBueEhIUVBrSlpGdy1FTmdfTk3SAXdBVV95cUxOcmNNYmRSelJUTGFub0pqb2"
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 '토큰화 사업' 협력",
+      "source": "연합뉴스",
+      "published_kst": "2026-12-10 10:02 KST",
+      "published_ts": 1796864556,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQmgzcG9wZS1oSjh1YXN4cjlkYVFTNkVhWWU5VEhkdjN1OFlFRlBpbUJXSmZqMjZ3dDZmRlh1Z3dnN1BFRDhfdGRCVm1keTNuSThsd0FiWHQtOUXSAWBBVV95cUxNQlRLSTgyS1dJYmtITExkQ3cteVcxTGRpRi1jMXpTdWVjVjh3ZUxwLTBtdHdDdGMyMHFKSWh0MV9fcTBpcW51ZDEtMzFBRkF1Nk1DTDlKaWlFZDVWd18zS1Y?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQmgzcG9wZS1oSjh1YXN4cjlkYVFTNkVhWWU5VEhkdjN1OFlFRlBpbUJXSmZqMjZ3dDZmRlh1Z3dnN1BFRDhfdGRCVm1keTNuSThsd0FiWHQtOUXSAWBBVV95cUxNQlRLSTgyS1dJYmtITExkQ3cteVcxTGRpRi1jMXpTdWVjVjh3ZUxwLT"
+    }
+  ]
 }
