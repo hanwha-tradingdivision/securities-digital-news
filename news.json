@@ -1,7 +1,39 @@
 {
   "query": "증권 디지털 OR STO OR 토큰증권 OR 토큰화 OR 디지털자산 OR 디지털채권",
-  "generated_kst": "2026-12-25 11:59 KST",
+  "generated_kst": "2026-12-26 11:54 KST",
   "items": [
+    {
+      "title": "토큰증권 시행 앞두고 '상품 부족' 풀릴까…與 법안 주목",
+      "source": "매일경제 마켓",
+      "published_kst": "2026-12-26 11:48 KST",
+      "published_ts": 1798253294,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zc3drY1BHVUwxcC1hYkM4eHdxMjNqclliOEZyLUtGYzRwa2FaOUN2cVh2ckMzTG1NM2d1ODQ5SVNQQlZlNVlxdlJsNVBURERTa3c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zc3drY1BHVUwxcC1hYkM4eHdxMjNqclliOEZyLUtGYzRwa2FaOUN2cVh2ckMzTG1NM2d1ODQ5SVNQQlZlNVlxdlJsNVBURERTa3c?oc=5\" target=\"_blank\">토큰증권 시행 앞두고 '상품 부족' 풀릴까…與 법안 주목</a>&nbsp;&nbsp;<font col"
+    },
+    {
+      "title": "DTCC 토큰화 서비스, 대상 증권 100종 넘어…미래에셋증권 美법인 등 20곳 계약",
+      "source": "제민일보",
+      "published_kst": "2026-12-25 23:14 KST",
+      "published_ts": 1798208054,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11NDU2TjRRNmhrQnhrcDhGN1dkcElyMTE3OE5xYllScXI5MDlNT0FoZEYwWl9BWTdzZjJWMXZhdTFaaWw4eGYySWFOWUwwWDN6TTFnVENHcFdOaXZoZnBXWEZSNlZjUnM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11NDU2TjRRNmhrQnhrcDhGN1dkcElyMTE3OE5xYllScXI5MDlNT0FoZEYwWl9BWTdzZjJWMXZhdTFaaWw4eGYySWFOWUwwWDN6TTFnVENHcFdOaXZoZnBXWEZSNlZjUnM?oc=5\" target=\"_blank\">DTCC 토큰화 서비스, 대상 증권 100종 넘어…"
+    },
+    {
+      "title": "토큰화 주간 브리핑…미 SEC, 월가와 가상자산 사이 장벽 허문다",
+      "source": "CoinDesk",
+      "published_kst": "2026-12-25 22:00 KST",
+      "published_ts": 1798203600,
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMURQai1iZllsN0lsb3dDYXg2elJqMTVsVkRBdkJxbjVlNEN6eHZrMGxxcEVLXzdMcw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPRk1raXRhejN2bmVWZnk1RnJMaklYbEpwV29MSDJWYmk5TEVYWU9OTVpNSVFqem95ZnFSR2RyWjYxX1FIUUV6TEpOZTNYMnJueEhqbDlSa2NBTkFJbkJfT3UzbU9EVHV5ZFNidGRwX0ltVG9PbXc2cXJVMEJPY0ZVN0JjT3ZXOFh0c1lZMU"
+    },
+    {
+      "title": "KB증권, AI·디지털본부 직속 편제하고 디지털플랫폼본부 신설",
+      "source": "퍼블릭뉴스통신",
+      "published_kst": "2026-12-25 17:15 KST",
+      "published_ts": 1798186543,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FZDNtX3BLcktySHk2Rk9PSlhDbVltclV5NC1QZjJtUUFRRDRDX2FBc0ljaVc2OU5fNWk2VEo0TzAwN2hMZnk2anVsTVVSMXMtemcwUG85SUZzMUJfanJrWGh3eWZlM0xUUHc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9FZDNtX3BLcktySHk2Rk9PSlhDbVltclV5NC1QZjJtUUFRRDRDX2FBc0ljaVc2OU5fNWk2VEo0TzAwN2hMZnk2anVsTVVSMXMtemcwUG85SUZzMUJfanJrWGh3eWZlM0xUUHc?oc=5\" target=\"_blank\">KB증권, AI·디지털본부 직속 편제하고 디"
+    },
     {
       "title": "KB증권, WM·IB 조직 재편… AI·디지털 사업 강화",
       "source": "IT조선",
@@ -28,19 +60,11 @@
     },
     {
       "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
-      "source": "매일경제 마켓",
+      "source": "매일경제",
       "published_kst": "2026-12-25 08:54 KST",
       "published_ts": 1798156454,
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xb0liQTQ4RUZha3k4SWxHN3ZORlhvVU5BXzNuRllrRFN5V3JGWVFKT1ctTUl5UTR1TUxwWjRsWGtIbXhVSEE2RkNWaDlJU010alE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xb0liQTQ4RUZha3k4SWxHN3ZORlhvVU5BXzNuRllrRFN5V3JGWVFKT1ctTUl5UTR1TUxwWjRsWGtIbXhVSEE2RkNWaDlJU010alE?oc=5\" target=\"_blank\">KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로</a>&nbsp;&nbsp"
-    },
-    {
-      "title": "12월 25일 비트버니 퀴즈 정답 ‘토큰증권’…KB스타뱅킹·카카오뱅크도",
-      "source": "비건뉴스",
-      "published_kst": "2026-12-25 08:09 KST",
-      "published_ts": 1798153790,
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ickc1UTJhMmh4aWlFd1ZYcmFsV2JVRENWcVdKcm5fc2VkU015WmRwS253MzVrbEdNUVMtbjVhV0RjZTN3aGJ0NU9CVTVKT0VqTTJZbm94Wk9OOGlXSG5WWmNCa1kzUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ickc1UTJhMmh4aWlFd1ZYcmFsV2JVRENWcVdKcm5fc2VkU015WmRwS253MzVrbEdNUVMtbjVhV0RjZTN3aGJ0NU9CVTVKT0VqTTJZbm94Wk9OOGlXSG5WWmNCa1kzUQ?oc=5\" target=\"_blank\">12월 25일 비트버니 퀴즈 정답 ‘토큰증권’…KB스"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3amNST25jaFlTUXEyTUFkUXB6OTNEQjEtRGUwWDlDMjZRb1pvYkJSQ1V1UEtaVHpFc2N5enRKNzVlblBpWFg3bU9rVE45TzlKTEpQTw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3amNST25jaFlTUXEyTUFkUXB6OTNEQjEtRGUwWDlDMjZRb1pvYkJSQ1V1UEtaVHpFc2N5enRKNzVlblBpWFg3bU9rVE45TzlKTEpQTw?oc=5\" target=\"_blank\">KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로</a>&nbsp;&n"
     },
     {
       "title": "KB증권·한화·삼성·유진투자증권, 토큰증권 동맹…인프라 공동 구축",
@@ -59,36 +83,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE96aWkwN3IzZjM4UHl6NkF1TUhwSWN2bzRkd3UtLTJtTmlGdVB3U0V5NU1OdXVLMEVXUmlGNUU0bkVFVUxDWVEyT0xhNGE3bF85aV9uYXlFaUgwUlIyb0lrSHhBeloyOF9tMEp1anEyaklQSkhh0gF0QVVfeXFMT3ppaTA3cjNmMzhQeXo2QX"
     },
     {
-      "title": "토큰증권 시장도 규모의 경제?…증권가 '합종연횡'",
-      "source": "데일리안",
-      "published_kst": "2026-12-25 00:10 KST",
-      "published_ts": 1798125000,
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTnhjdE9wOFh6X19nckJURG9ocnVGbFRmNkRscVJMN0JnR2ZTNy1MdHZhMHBCRlpSdFViRnJpYVFXbVNVZUw5NUNsU25BQU0td01oYlk1YlpaZXo4US1qeUhYQXFYMzQweDJ3LVNNMWJjeERCeHlnRkVSMGE5dFdHZEo5U25lSHcxWkFYSUFjVGI2R1ppTnk1dHdEQXp5dlN4aXdzbTNkVXNGZW9NZ1JfeGZ1bjZlZHJ0TS1yaF9PQjgtaXpzLXJYM0xOdXBLWW9GdlNCa1V1RGNXb1lRdllDb3BZLUw2cFROc3JYeWFhSFZsaHZDbDNiUGFlMXZ5R0dRbFJBRUtncDNNaUlMckRIZU9zZ2lrejZpSkZrT1U2c2g4NU0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxOTnhjdE9wOFh6X19nckJURG9ocnVGbFRmNkRscVJMN0JnR2ZTNy1MdHZhMHBCRlpSdFViRnJpYVFXbVNVZUw5NUNsU25BQU0td01oYlk1YlpaZXo4US1qeUhYQXFYMzQweDJ3LVNNMWJjeERCeHlnRkVSMGE5dFdHZEo5U25lSHcxWkFYSU"
-    },
-    {
       "title": "KB증권, AI·디지털 조직 강화…최두희 커뮤니케이션본부장 승진",
       "source": "한스경제",
       "published_kst": "2026-12-24 22:21 KST",
       "published_ts": 1798118472,
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBla25FbkpMV3hBYTBLbktoTVNGOEVRR1Bad2xGeGZHUFlVSUFyTFk4YnlNR1dOMEttcmY4c1lsU25HWl9IaUk2MXRlUmxjbFVWYW5LSDNmTXg5ak9NTTJfY2dabm5pa0d2d3Bv0gFvQVVfeXFMUDB2RkxYTWRxVHlpc1kzamZlM0M3aTBZODlkQXV0OGt3M1laeEY3WjR0Q0RiWmI3VVM3NVZBRlJCOGdUR2htX2ptU1p4akwyRW5fS2p6bm1vZGxjMGE3cDRObTRwSk93eXpYVG05QVY0?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBla25FbkpMV3hBYTBLbktoTVNGOEVRR1Bad2xGeGZHUFlVSUFyTFk4YnlNR1dOMEttcmY4c1lsU25HWl9IaUk2MXRlUmxjbFVWYW5LSDNmTXg5ak9NTTJfY2dabm5pa0d2d3Bv0gFvQVVfeXFMUDB2RkxYTWRxVHlpc1kzamZlM0M3aTBZOD"
-    },
-    {
-      "title": "하나증권, 각자대표별 사업 재편...‘AI디지털그룹’ 신설",
-      "source": "비즈월드",
-      "published_kst": "2026-12-24 22:04 KST",
-      "published_ts": 1798117440,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wb0FFa0pQRmw0UEIyM0ZUSG5WV3ZWZG9nMnhRV3J1NUZXTGVDUnZsVjhfaHFBLUI2SHN3NFplSW1Wc2pGc1JEYmxIaXBMQUU0UGo3dXFhN0JoZElIME5CSFM1QmZCVU04OFE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wb0FFa0pQRmw0UEIyM0ZUSG5WV3ZWZG9nMnhRV3J1NUZXTGVDUnZsVjhfaHFBLUI2SHN3NFplSW1Wc2pGc1JEYmxIaXBMQUU0UGo3dXFhN0JoZElIME5CSFM1QmZCVU04OFE?oc=5\" target=\"_blank\">하나증권, 각자대표별 사업 재편...‘AI디"
-    },
-    {
-      "title": "SK증권, 노후 PC 840대 기증으로 취약계층 ‘디지털 날개’ 달아줬다",
-      "source": "리드경제",
-      "published_kst": "2026-12-24 21:14 KST",
-      "published_ts": 1798114468,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWjhmWjg0eXU1dlJaSGl2R3JOa1pJSDluQVI3SmlqUTV0bnBYemJia2QzT2Q1V1NpZGxUMmFBc2RnYm5OREZjQkp6NFZoQmM4OEZSdXl0UjN4eWs4a0taTUFNX25VMm5HanZjRVJROEI?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWjhmWjg0eXU1dlJaSGl2R3JOa1pJSDluQVI3SmlqUTV0bnBYemJia2QzT2Q1V1NpZGxUMmFBc2RnYm5OREZjQkp6NFZoQmM4OEZSdXl0UjN4eWs4a0taTUFNX25VMm5HanZjRVJROEI?oc=5\" target=\"_blank\">SK증권, 노후 PC 840대"
     },
     {
       "title": "KB증권, IB 2그룹 체제로 재편...AI·디지털본부 대표 직속",
@@ -155,14 +155,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mcmJBSVppTVQ3UjhtQ3VZZDh5Sm5kNm52ZU1ZVlRybmJRcW43a0hleUMzeW1zb3M4TFJvTmdUeHozcVgyazd6SWtsN3NSR1hZbEdGSWRNbDY1Zw?oc=5\" target=\"_blank\">KB증권, AI·디지털본부 대표 직속으로…IB 2그룹 체제 재편</a>&nbsp;"
     },
     {
-      "title": "KB·한화투자·삼성·유진투자, 토큰증권 MOU 체결",
-      "source": "이뉴스투데이",
-      "published_kst": "2026-12-24 17:36 KST",
-      "published_ts": 1798101390,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UlY1bzZiZlg5WXh3NDZNME13Yy1PZUc1M1h3YlZScjJSX19IaWFYdWRKYzk2Sy1BdS1PZUktaE1ndnBzTzJUcHZKUWxWX2ZuNmFpclhQYjRVZ0kxT2drczJEODdvOTBjSDJ0c2EtRljSAXRBVV95cUxNM2s2QkpKbnhkcVFtV09LcUpuZG0zdXczY011dG5EcU5LbU1LSFIxZVFpYUFIWW1Obnp2VUhENUJadGFvdFpWVHowR1B6VFgzZ3VGeTBNX1YyR3VzWXd4S2hackZzOHp1azNEQWhlbGZJaHdKYQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE83UlY1bzZiZlg5WXh3NDZNME13Yy1PZUc1M1h3YlZScjJSX19IaWFYdWRKYzk2Sy1BdS1PZUktaE1ndnBzTzJUcHZKUWxWX2ZuNmFpclhQYjRVZ0kxT2drczJEODdvOTBjSDJ0c2EtRljSAXRBVV95cUxNM2s2QkpKbnhkcVFtV09LcUpuZG"
-    },
-    {
       "title": "KB증권, AI·디지털 강화 조직개편…생산적 금융 확대",
       "source": "글로벌이코노믹",
       "published_kst": "2026-12-24 17:29 KST",
@@ -177,14 +169,6 @@
       "published_ts": 1798100608,
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oUWVfSVJ2d0VqdXdtLVJKUnZxZlZrUzJMdkFkRHgwUFM2eG8xTXBNM1ptc3RiXy1la1JSTHZhQnl6NmxTZmlpdVFMX0hZLWZ1NHhMc3RHblB4RXNNZlRNZmlqTUw2clpzS2tDTXN6d0E?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5oUWVfSVJ2d0VqdXdtLVJKUnZxZlZrUzJMdkFkRHgwUFM2eG8xTXBNM1ptc3RiXy1la1JSTHZhQnl6NmxTZmlpdVFMX0hZLWZ1NHhMc3RHblB4RXNNZlRNZmlqTUw2clpzS2tDTXN6d0E?oc=5\" target=\"_blank\">KB증권, AI·디지털본부 대"
-    },
-    {
-      "title": "KB증권, 테크 그룹·디지털플랫폼본부 신설",
-      "source": "주간한국",
-      "published_kst": "2026-12-24 17:22 KST",
-      "published_ts": 1798100526,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NWENLOXZkZWJhdWVMMHczNU00NmRldWcweVp4d244MjdQVmFsMGIyRzFCdWZvUFp5TzBuOVVIMm9ZTWh1RXB2RXVHNGlnWjc2ZzIyMVFDN2ROQ20xalBiU1ZLVUpzdW5GbWlJUkwwY3XSAXRBVV95cUxNalo5VGs4eENOVVZDeWktYnJkTnZ5cU12aHhPUG82UDlVUmlYWmpvdHRXWkNtQTM0dmRLWUF1UXZ0MDNSTHpEc1hWeXBfUjkwZHZ5bllCLTFFbFY4VWZlRmxMSzAxUUU2MUs0Snd3S0VuTGtyUA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9NWENLOXZkZWJhdWVMMHczNU00NmRldWcweVp4d244MjdQVmFsMGIyRzFCdWZvUFp5TzBuOVVIMm9ZTWh1RXB2RXVHNGlnWjc2ZzIyMVFDN2ROQ20xalBiU1ZLVUpzdW5GbWlJUkwwY3XSAXRBVV95cUxNalo5VGs4eENOVVZDeWktYnJkTn"
     },
     {
       "title": "KB증권, 강진두 단독대표 체제로 조직개편 \"AI·디지털 강화\"",
@@ -219,28 +203,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KWDFwc01Na0dCN2NrYVRwZzdISnJqYi1wX0ZJaVZLYVllX0NuWDhzWGRMTTU0aVJtUWxLd2N4UGpaU2l6NHc4WHJ1dVJjejVOdVltbnBnOEhlU29pV1E?oc=5\" target=\"_blank\">KB증권, 성장사업 중심 조직개편…AI·디지털 혁신 가속</a>&nbsp"
     },
     {
+      "title": "KB증권, AI·디지털 혁신에 방점 찍은 조직개편…미래 성장동력 확보",
+      "source": "프라임경제",
+      "published_kst": "2026-12-24 17:00 KST",
+      "published_ts": 1798099205,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hRVl0aVFPeHRIVHRuUWhNR2FVczViMjBuS3VFeFJzY25xN0NYWGVDczQ5VDZaUUdtSGJhRy00bGZhOXltUlZJckt5VWdzaF9ZblpyeGsxQVBqSVdUTWhsR0VXWGNnaGw3Vk5IYnBXdjYzUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9hRVl0aVFPeHRIVHRuUWhNR2FVczViMjBuS3VFeFJzY25xN0NYWGVDczQ5VDZaUUdtSGJhRy00bGZhOXltUlZJckt5VWdzaF9ZblpyeGsxQVBqSVdUTWhsR0VXWGNnaGw3Vk5IYnBXdjYzUQ?oc=5\" target=\"_blank\">KB증권, AI·디지털 "
+    },
+    {
       "title": "KB증권, 조직개편…AX 본격화·디지털 플랫폼 경쟁력 확대",
       "source": "전자신문",
       "published_kst": "2026-12-24 16:59 KST",
       "published_ts": 1798099157,
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16MkFkQ3p4TUVVXzNJMXMzSXRCX3JyS3k5ZmFrbDEwMzM4ZVdLNEt6NVZMSWpDSHBrdjFWNmFudkRNaFBvMlhORUN1SlYydw?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE16MkFkQ3p4TUVVXzNJMXMzSXRCX3JyS3k5ZmFrbDEwMzM4ZVdLNEt6NVZMSWpDSHBrdjFWNmFudkRNaFBvMlhORUN1SlYydw?oc=5\" target=\"_blank\">KB증권, 조직개편…AX 본격화·디지털 플랫폼 경쟁력 확대</a>&nbsp;&nbsp;<font color=\""
-    },
-    {
-      "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU 체결",
-      "source": "S저널",
-      "published_kst": "2026-12-24 16:57 KST",
-      "published_ts": 1798099074,
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zazdlQXhXb2VuLTlFZTl6ZjYzV3RycXE1WC0wNjF5RjdadHJ1NmM5LUhLWVdCLUQ5Ml9hUk1WOHJ2dG5sT0U3MmRfcjc5c3pBQkFZVEo2aEF6b3U1UVFrQy1VUWNmODRnc3lENWxR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5zazdlQXhXb2VuLTlFZTl6ZjYzV3RycXE1WC0wNjF5RjdadHJ1NmM5LUhLWVdCLUQ5Ml9hUk1WOHJ2dG5sT0U3MmRfcjc5c3pBQkFZVEo2aEF6b3U1UVFrQy1VUWNmODRnc3lENWxR?oc=5\" target=\"_blank\">KB증권, 한화·삼성·유진투자증권과"
-    },
-    {
-      "title": "KB증권, AI·디지털본부 대표 직속으로 … 2027년 조직개편 단행",
-      "source": "뉴데일리 경제",
-      "published_kst": "2026-12-24 16:50 KST",
-      "published_ts": 1798098650,
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80VEJIdFRJNF9HTXRudGNzS2xrS3JmdGJpMHItWi1Dc3pVTkhHeVdFQ2hySGdaZEFGUEFyOF8yallPOEw4SlhtNDVxdmRoNVhuMmFxelJfaVlEcnhhUnhsU2tBaDEyN3lHT0NUNnlSTnNQY1c2bzAwOFpDVdIBgAFBVV95cUxOVUxYWG9pd0hsWHhSWm5IbDFYOTdoZG8zdmtIN0dmbzdQRW5qd2d6cXV3RWZudzNBQXRkbG1MTG9xTEVXV2c0aEUxeFZlR1FHb3pWV3lmc0VfWWRnWUpQcHhwLWVlb2ZZSTQ2aGhsUTNlcFo1c1UycEIxZGV5dkFfag?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE80VEJIdFRJNF9HTXRudGNzS2xrS3JmdGJpMHItWi1Dc3pVTkhHeVdFQ2hySGdaZEFGUEFyOF8yallPOEw4SlhtNDVxdmRoNVhuMmFxelJfaVlEcnhhUnhsU2tBaDEyN3lHT0NUNnlSTnNQY1c2bzAwOFpDVdIBgAFBVV95cUxOVUxYWG9pd0"
     },
     {
       "title": "KB證, 한화·삼성·유진투자증권과 토큰증권 '동맹'...인프라부터 유통까지 맞손",
@@ -259,36 +235,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBuMjluRHgxTlpFMXNTY0dtcUluV1d2OVRGTFNxTVZHSkcxeGNtT19jQ0pYeEp1ZGRjeEZtRWc1N2ViU2ZjUXd0UFJ0b3I1M0Q2aTQwZlZCSEFHczNELUNIaFlsM0RlamVBMkE?oc=5\" target=\"_blank\">KB·한화·삼성·유진증권, 토큰증권 사업 협"
     },
     {
-      "title": "SK증권, 노후 IT기기 재활용해 정보 취약계층 디지털 복지 지원",
-      "source": "파이낸셜투데이",
-      "published_kst": "2026-12-24 16:20 KST",
-      "published_ts": 1798096838,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nb3lOMThYaEI4aEFVM2FMeEprWkNZSnpGd0ROcVhoM3NMaklJaXdEU19kWkpvSnBoRjhuclF1MDRFdE9GRVpNSXQzMEhsWTFoV0xLb2J2UHR5bC1fMTRGMTlkLUdiakVzU3fSAW5BVV95cUxQTml1T0ZlZVpUV1FGNWNtZXpiTzB5X0JGdkpfdWg3LU5LdjJKLUdSMzYxa3ZweE1jYnM3cGxnOFVQbXlaT2lRMHNhZDItYVJhR2tmUlI4Tlc2VGhmMENwc3NvWVRCdTF1YklKX09nQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nb3lOMThYaEI4aEFVM2FMeEprWkNZSnpGd0ROcVhoM3NMaklJaXdEU19kWkpvSnBoRjhuclF1MDRFdE9GRVpNSXQzMEhsWTFoV0xLb2J2UHR5bC1fMTRGMTlkLUdiakVzU3fSAW5BVV95cUxQTml1T0ZlZVpUV1FGNWNtZXpiTzB5X0JGdk"
-    },
-    {
-      "title": "'토큰증권'인데 거래는 원화로?…\"스테이블코인은 시기상조\"",
-      "source": "블루밍비트",
-      "published_kst": "2026-12-24 16:10 KST",
-      "published_ts": 1798096227,
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZXdMSzJPMjlHOUhpUi1kaVN4cGFYUUZHTXhCbE0tY1lpQUtUOFpOSnhfa2JueHpHVHBQSzEtSmxSelJXMWFCV1dJU2YxaW9R?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZXdMSzJPMjlHOUhpUi1kaVN4cGFYUUZHTXhCbE0tY1lpQUtUOFpOSnhfa2JueHpHVHBQSzEtSmxSelJXMWFCV1dJU2YxaW9R?oc=5\" target=\"_blank\">'토큰증권'인데 거래는 원화로?…\"스테이블코인은 시기상조\"</a>&nbsp;&nbsp;<font color"
-    },
-    {
-      "title": "KB·한화·삼성·유진투자증권, 토큰증권 인프라 및 상품 개발 '맞손'",
-      "source": "데일리한국",
-      "published_kst": "2026-12-24 16:01 KST",
-      "published_ts": 1798095703,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLQ2tGY3MtcTI3V0VjU3NXNVdPSDlxcGRfQVNuVVdoME1TV2ZOWHJPSW13M1pYN3VrQU9UbGY4TENueFdMTVA1Yi1pREZTdm1NNEd2eGpBQlBja0ZDSTduM1dPNFNrckVod1lEdWVNQdIBc0FVX3lxTE1sXzZRUlBJZDV6TlhXa29rYWJEMmJxWTNFNGxNTGVNdDBVR0F6VnRzMVZ6SWdVWjNOMUpKWXBFWHlMYURWTElmRDRFUTNoWHFuTmRXS0Uyc2haRl9UV1hfUTJTanpIZlJrRWl5UTBUZ3F6Mm8?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBLQ2tGY3MtcTI3V0VjU3NXNVdPSDlxcGRfQVNuVVdoME1TV2ZOWHJPSW13M1pYN3VrQU9UbGY4TENueFdMTVA1Yi1pREZTdm1NNEd2eGpBQlBja0ZDSTduM1dPNFNrckVod1lEdWVNQdIBc0FVX3lxTE1sXzZRUlBJZDV6TlhXa29rYWJEMm"
-    },
-    {
-      "title": "금융결제원 \"토큰화 국채, 한은 적격담보·RP대상증권 인정 검토해야\"",
-      "source": "이데일리",
-      "published_kst": "2026-12-24 15:58 KST",
-      "published_ts": 1798095497,
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZk10dnFHOHFMN0tzaXB5T3d4WV9ReW9Pd0xoM0hJVU4tbk1ZcWY0cWZKVTBNaUU1QWlHenVqZTJkV3BtTmh6aHp6a2l1anI3QjRMMzZ0cjVQQzlIQkdUNHBfd3pnTVMyUW9Hdm9JQ1VNTkU5UUE3OVRWM2l5S3dPNw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQZk10dnFHOHFMN0tzaXB5T3d4WV9ReW9Pd0xoM0hJVU4tbk1ZcWY0cWZKVTBNaUU1QWlHenVqZTJkV3BtTmh6aHp6a2l1anI3QjRMMzZ0cjVQQzlIQkdUNHBfd3pnTVMyUW9Hdm9JQ1VNTkU5UUE3OVRWM2l5S3dPNw?oc=5\" target=\"_"
+      "title": "토큰증권(STO) 시대 열린다…2027년 2월 4일 금융시장 판 바뀐다",
+      "source": "진주인터넷뉴스",
+      "published_kst": "2026-12-24 16:00 KST",
+      "published_ts": 1798095605,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tQW1rYWgtaXhvN0JRVVlNWEE2NW84QTIzQWlQRmxMc1VBUVJwTGc0QURLWHEzbHloeDBfT0xHZzc1dV9tR2hmTENxSk8tZGRKSXVRazN1Q1MyVU5wOWtMR2NpVFhyaERRRng2N2JYUkY5aFYzQlhF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5tQW1rYWgtaXhvN0JRVVlNWEE2NW84QTIzQWlQRmxMc1VBUVJwTGc0QURLWHEzbHloeDBfT0xHZzc1dV9tR2hmTENxSk8tZGRKSXVRazN1Q1MyVU5wOWtMR2NpVFhyaERRRng2N2JYUkY5aFYzQlhF?oc=5\" target=\"_blank\">토큰증권(ST"
     },
     {
       "title": "KB·한화·삼성·유진투자증권, 토큰증권 사업 협력…인프라 공동 활용 추진",
@@ -315,14 +267,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXR0pqZGtNOWNqM2cwT29UVlk0bEJhMWhKcWZiSV9QNkFhRE1LV3ZCUHhkQ3BQZmdaOGMxclVpNDlJV0VIb3R3MWpuNDY4cG9Rems0UTNDYnJIMkxwekw5OGNmN0dUWDg?oc=5\" target=\"_blank\">KB·한화·삼성·유진증권, 토큰증권 협력…상품 발행"
     },
     {
-      "title": "[뉴스워커_KB증권] 증권사 4곳 토큰증권 협력…인프라 공동 활용 추진",
-      "source": "뉴스워커",
-      "published_kst": "2026-12-24 15:48 KST",
-      "published_ts": 1798094920,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ranJHSEdCNVdjYjIweGtmZnlibzRTZWpQdDFfcXRrSll6M2pKXzQ4T3FLeXppRXp5YjJjbkxNZDBBYnRfaF80VkgtWklLU3ZqMlR2aXczbEVJUEk0TEIzcjcweTU2cVVnVldnRnRmS0PSAXRBVV95cUxPMTZtVHBPSzFkcGVUaDVxbjlZSHYzclU2anpmNkpvbDJGUkZQeGdZcXNQLWRXUGlIU0JlSkxJbDlzYjJNdHVqMXdiekJteVM3blRWVFBkSUl3VVNlUjlCOVdfM0xzeDJYbk9VWG1IRXRvQWxORA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9ranJHSEdCNVdjYjIweGtmZnlibzRTZWpQdDFfcXRrSll6M2pKXzQ4T3FLeXppRXp5YjJjbkxNZDBBYnRfaF80VkgtWklLU3ZqMlR2aXczbEVJUEk0TEIzcjcweTU2cVVnVldnRnRmS0PSAXRBVV95cUxPMTZtVHBPSzFkcGVUaDVxbjlZSH"
-    },
-    {
       "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 협력…공동 인프라 구축·상품 발굴 추진",
       "source": "폴리뉴스 Polinews",
       "published_kst": "2026-12-24 15:46 KST",
@@ -337,30 +281,6 @@
       "published_ts": 1798094545,
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QejNLaDBfcmhQUDJtb2RxWF9PS0ZDTWYtb3pDT0dfektoUVM5RW1ibnBMd2dPd2NjdC13czFzNVRIZDBpV2twazhud2lyM1A0TWl3TWVhNEsxYzNZc1dUamgxdzJ2OVot?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QejNLaDBfcmhQUDJtb2RxWF9PS0ZDTWYtb3pDT0dfektoUVM5RW1ibnBMd2dPd2NjdC13czFzNVRIZDBpV2twazhud2lyM1A0TWl3TWVhNEsxYzNZc1dUamgxdzJ2OVot?oc=5\" target=\"_blank\">토큰증권 사업 'KB·한화·삼성·유진' 4개 증권"
-    },
-    {
-      "title": "하나증권 정영균·박재현 각자대표 체제 본격화, AI·디지털·정보보안 역량 강화",
-      "source": "비즈니스포스트",
-      "published_kst": "2026-12-24 15:39 KST",
-      "published_ts": 1798094350,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TM2M2MGtQRU9iNGxTMWluZ0lfNHRIOG15TWdjMmVwMURvcW1CZTdwTVZxeXVoMUdXckh6WXNicEJoSUJwZmRRM29haFZ4eUxHamphTXg1b3dFdlpvRnBlVlgwZURfXzd4NkhWbWhzNnk5V2c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5TM2M2MGtQRU9iNGxTMWluZ0lfNHRIOG15TWdjMmVwMURvcW1CZTdwTVZxeXVoMUdXckh6WXNicEJoSUJwZmRRM29haFZ4eUxHamphTXg1b3dFdlpvRnBlVlgwZURfXzd4NkhWbWhzNnk5V2c?oc=5\" target=\"_blank\">하나증권 정영균·박재현"
-    },
-    {
-      "title": "SK증권, IT 자원순환으로 정보 취약계층 디지털 복지 지원",
-      "source": "이투데이",
-      "published_kst": "2026-12-24 15:23 KST",
-      "published_ts": 1798093380,
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoeVlnU0lDTHgxc2NGU1VXZUVKTzNsSlN3aWc1bTZPUUhUUkxSYmc1U1FtemJVdlFCd0JUQ3pxTGQ5djN4cjZ0LTdsSk5XOURRbWxoMQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoeVlnU0lDTHgxc2NGU1VXZUVKTzNsSlN3aWc1bTZPUUhUUkxSYmc1U1FtemJVdlFCd0JUQ3pxTGQ5djN4cjZ0LTdsSk5XOURRbWxoMQ?oc=5\" target=\"_blank\">SK증권, IT 자원순환으로 정보 취약계층 디지털 복지 지원</a>&nbsp;&nbsp;<fon"
-    },
-    {
-      "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권사업 업무협약 체결",
-      "source": "인더뉴스",
-      "published_kst": "2026-12-24 15:17 KST",
-      "published_ts": 1798093075,
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lSTVRRlhxc1BQV1FORDJxaEgwV3pXSGdoUDhNSUZ5cHRQbER5RXQ4andCdnpNZFFreXVFeWF1aU8yREs1ZzFUZEt3QkpEaENyV19ORmlCMVBMVFhXWEVZZUR6OGE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lSTVRRlhxc1BQV1FORDJxaEgwV3pXSGdoUDhNSUZ5cHRQbER5RXQ4andCdnpNZFFreXVFeWF1aU8yREs1ZzFUZEt3QkpEaENyV19ORmlCMVBMVFhXWEVZZUR6OGE?oc=5\" target=\"_blank\">KB증권, 한화·삼성·유진투자증권과 토큰증권사업 업무협약 "
     },
     {
       "title": "STO 시행 '코앞' 조각투자 장외거래소 인가 임박…신탁법은 '난항'",
@@ -401,6 +321,86 @@
       "published_ts": 1798091067,
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCRXNYSTRpenVUanBpUlRyRGVjMWEyanRSUXNwNXpCYXByZk9vMDcwdHg2cEhRZ0dVMFVCZ2MxQ3FQVjFGNnEwUERXVl9wbUFGWTBMMklLb3pyTGtRcUMtTURTRG41eVNCUWR6SzBZYVF6UQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBCRXNYSTRpenVUanBpUlRyRGVjMWEyanRSUXNwNXpCYXByZk9vMDcwdHg2cEhRZ0dVMFVCZ2MxQ3FQVjFGNnEwUERXVl9wbUFGWTBMMklLb3pyTGtRcUMtTURTRG41eVNCUWR6SzBZYVF6UQ?oc=5\" target=\"_blank\">KB증권, 한화·삼성·유"
+    },
+    {
+      "title": "하나증권, IB·WM 각자대표 체제 본격화...투자자산관리·리서치 대표 직속으로",
+      "source": "녹색경제신문",
+      "published_kst": "2026-12-24 14:19 KST",
+      "published_ts": 1798089547,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YYUpUcXpoOU1GOTFFbnk3YVkwc0tocVprdkkzX1h1MjlLOTJPNVEwT1dFa3JRSlp2YXFsSGdIa2RNUHpRVlRGbWVvRHplSlJGdWlqdk5iU1VCcTFYLXVlQ1ROZWhtNm9u?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YYUpUcXpoOU1GOTFFbnk3YVkwc0tocVprdkkzX1h1MjlLOTJPNVEwT1dFa3JRSlp2YXFsSGdIa2RNUHpRVlRGbWVvRHplSlJGdWlqdk5iU1VCcTFYLXVlQ1ROZWhtNm9u?oc=5\" target=\"_blank\">하나증권, IB·WM 각자대표 체제 본격화...투"
+    },
+    {
+      "title": "“토큰증권 생태계 키운다”…KB증권 등 4개사, 인프라·교차판매 맞손",
+      "source": "투데이신문",
+      "published_kst": "2026-12-24 14:18 KST",
+      "published_ts": 1798089519,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96UlRUc0l6RVFwUDlna3E4bk5tVkVvMTVVbnF6aFpXS1lkXzRDbUNiY01mOG5qTS15NXFjUDNGbjJ4ZVd0V0RDWHVqN3NzanNMRUlXLXhfQnl4bURjVWQ2aThsVTVuWkgwN0kw0gFvQVVfeXFMUHlVWXVHWFlNazhKMTVCS291RXJacVdVNFZqeFRreDNMMGtCX2FXdTFtLTc0bVVBLUhXazczekVnRVBzUi1uaHJkcFFSTWhVUklUZE5oYnBjc0c3eFk1b2d4RXAxNlZXMF9BWWx2bVNv?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE96UlRUc0l6RVFwUDlna3E4bk5tVkVvMTVVbnF6aFpXS1lkXzRDbUNiY01mOG5qTS15NXFjUDNGbjJ4ZVd0V0RDWHVqN3NzanNMRUlXLXhfQnl4bURjVWQ2aThsVTVuWkgwN0kw0gFvQVVfeXFMUHlVWXVHWFlNazhKMTVCS291RXJacVdVNF"
+    },
+    {
+      "title": "KB·한화·삼성·유진證, 토큰증권 '연합'…인프라 공유하고 상품 교차판매",
+      "source": "팝콘뉴스",
+      "published_kst": "2026-12-24 14:16 KST",
+      "published_ts": 1798089403,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeXFJMHNsQ2hTVlNiZE5wRjh6Q19yazFDZW1sSlFzY3FOR1dxc3VLUlZHckNjdXlKSkk1U3F5bk4zamJEbDBMc01hMk5FNHJkZmRleFRJUXRwRHJNbzRIQ1AtU2p5QUNtMXlzamJn0gFyQVVfeXFMUFpSYWNBbmk2OFlkRVlHNVRnX3V6VFNVSFEwSS1nYnROTnVuN2xwN09udDdHNGpEYVBUOURIM2laX1U1d3k4NloyY3kxWUpWUDFERW53VlZPVEllREhrSnJWUGxIaXhMcTRpUGdwWmc2WVN3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeXFJMHNsQ2hTVlNiZE5wRjh6Q19yazFDZW1sSlFzY3FOR1dxc3VLUlZHckNjdXlKSkk1U3F5bk4zamJEbDBMc01hMk5FNHJkZmRleFRJUXRwRHJNbzRIQ1AtU2p5QUNtMXlzamJn0gFyQVVfeXFMUFpSYWNBbmk2OFlkRVlHNVRnX3V6VF"
+    },
+    {
+      "title": "하나증권, 정영균·박재현 각자대표 체제 조직개편…AI디지털그룹 신설",
+      "source": "한국금융신문",
+      "published_kst": "2026-12-24 14:06 KST",
+      "published_ts": 1798088793,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rVEVaUW92Ylc5T2xjeU1XMHc4U0pQRVhlVmV6cTN5NEVvaWhTUWhZM3JrbG5URUZQQXllSlNya0E0NlBvOGVLRnFKR2Q4SWVtV20td2l3c0ZUZGFYUFJLQkE3bkI0OFU2amVHWWpNUDlDTWVlQXlyZVJaYjM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9rVEVaUW92Ylc5T2xjeU1XMHc4U0pQRVhlVmV6cTN5NEVvaWhTUWhZM3JrbG5URUZQQXllSlNya0E0NlBvOGVLRnFKR2Q4SWVtV20td2l3c0ZUZGFYUFJLQkE3bkI0OFU2amVHWWpNUDlDTWVlQXlyZVJaYjM?oc=5\" target=\"_blank\">"
+    },
+    {
+      "title": "KB·한화·삼성·유진투자증권, 토큰증권 사업 협력",
+      "source": "코리아리포트",
+      "published_kst": "2026-12-24 13:58 KST",
+      "published_ts": 1798088333,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xT0pkaEp5b2xjUVlVRnBPekd0Q21SekU0MlVueExydE0zNE8zQWhQbE9wblBIdVBTUnJJUFNOODdBa0M1RzBpUmNFSUxZX2dTOGo0UV9yQ1hRU01FSTBadC11bW5RWnB0clgtU0kyc0M?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9xT0pkaEp5b2xjUVlVRnBPekd0Q21SekU0MlVueExydE0zNE8zQWhQbE9wblBIdVBTUnJJUFNOODdBa0M1RzBpUmNFSUxZX2dTOGo0UV9yQ1hRU01FSTBadC11bW5RWnB0clgtU0kyc0M?oc=5\" target=\"_blank\">KB·한화·삼성·유진투자증권,"
+    },
+    {
+      "title": "토큰증권 제도 시행 임박… 증권사 간 사업 협력 구체화",
+      "source": "비즈트리뷴",
+      "published_kst": "2026-12-24 13:49 KST",
+      "published_ts": 1798087740,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1bzNjaVhzeGRrOFVrWFhqVWV4OGVrV3ZXTGhtbV9Qd004aUFXWDFxSERMRzNWQTFYek9oZ0QyXzlFbTh2WGVBajh2MGR0SHZXV21aeG1DTXRXdWliQ2I5U1gzV3ZXS2NoejNOaTM4RFY?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA1bzNjaVhzeGRrOFVrWFhqVWV4OGVrV3ZXTGhtbV9Qd004aUFXWDFxSERMRzNWQTFYek9oZ0QyXzlFbTh2WGVBajh2MGR0SHZXV21aeG1DTXRXdWliQ2I5U1gzV3ZXS2NoejNOaTM4RFY?oc=5\" target=\"_blank\">토큰증권 제도 시행 임박… 증"
+    },
+    {
+      "title": "하나증권, 각자대표 체제 전환…WM·AI디지털 경쟁력 강화",
+      "source": "글로벌이코노믹",
+      "published_kst": "2026-12-24 13:47 KST",
+      "published_ts": 1798087627,
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZmhwamFURktQS1NmSE9KQlpxbEVxczBzV2xrdURteWNnQzc1YVA4YXFCeHl3VW9fYjBRQ3hqYmNwU3Q4VDhuZmRQcERJRmg2ZDZlMGZRZENDY1lsampSd0lOQWU5UzBPVXliZl91YmpmandVYzNKYUJSMzZKanJtcWFvejk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQZmhwamFURktQS1NmSE9KQlpxbEVxczBzV2xrdURteWNnQzc1YVA4YXFCeHl3VW9fYjBRQ3hqYmNwU3Q4VDhuZmRQcERJRmg2ZDZlMGZRZENDY1lsampSd0lOQWU5UzBPVXliZl91YmpmandVYzNKYUJSMzZKanJtcWFvejk?oc=5\" targ"
+    },
+    {
+      "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU",
+      "source": "전자신문",
+      "published_kst": "2026-12-24 13:42 KST",
+      "published_ts": 1798087345,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVEl3RURCRE5vWGtiUjNUVmZtQVhRRzdVM1ZKQl9OeWprSUk5c3RMOWxIN1dGRER1bnNGOFZLOEpSTk44VWc4b2JCOE9TZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVEl3RURCRE5vWGtiUjNUVmZtQVhRRzdVM1ZKQl9OeWprSUk5c3RMOWxIN1dGRER1bnNGOFZLOEpSTk44VWc4b2JCOE9TZw?oc=5\" target=\"_blank\">KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU</a>&nbsp;&nbsp;<font color=\"#"
+    },
+    {
+      "title": "KB·한화·삼성·유진증권, 토큰증권 사업 협력 위해 '맞손'",
+      "source": "SBS Biz",
+      "published_kst": "2026-12-24 13:36 KST",
+      "published_ts": 1798086960,
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01a3lTZWZlUTFQelBuNldUNVFqXzlpZG42eUYxNE5JTXNtY1VPRjZXZWpqZ1VleENFbm43U2FFQ1Z6YnctdGdXYTJPOWw0LVpxTFNv0gFYQVVfeXFMUDJYbW9pQk12WHdHU055VUpNWDRMVXVscHd6SnczUHUwank4OHV4UXlJaFQtMGU0dEV2eHJzNFk5RjdqQVFJOVBTU1RNd0M0ME83LU0wZWJUdA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE01a3lTZWZlUTFQelBuNldUNVFqXzlpZG42eUYxNE5JTXNtY1VPRjZXZWpqZ1VleENFbm43U2FFQ1Z6YnctdGdXYTJPOWw0LVpxTFNv0gFYQVVfeXFMUDJYbW9pQk12WHdHU055VUpNWDRMVXVscHd6SnczUHUwank4OHV4UXlJaFQtMGU0dE"
+    },
+    {
+      "title": "KB증권 등 4개 증권사, 토큰증권 인프라 공동 활용",
+      "source": "라이센스뉴스",
+      "published_kst": "2026-12-24 13:21 KST",
+      "published_ts": 1798086105,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSUUl1Yl9WcUlEYkhLb25yaXRjbWlYMW43cVJCN1BBTjhta0VZTUpWWHI3NmtycjczOHpiOWYwTklBSHkxeS1QbXkzaThpd1R5X2w5Um1ZTUVDSnBaT214U0NXSURLRlpFd1BR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBSUUl1Yl9WcUlEYkhLb25yaXRjbWlYMW43cVJCN1BBTjhta0VZTUpWWHI3NmtycjczOHpiOWYwTklBSHkxeS1QbXkzaThpd1R5X2w5Um1ZTUVDSnBaT214U0NXSURLRlpFd1BR?oc=5\" target=\"_blank\">KB증권 등 4개 증권사, 토큰증권 인프라"
     }
   ]
 }
